@@ -1,0 +1,4799 @@
+[
+  {
+    "id": 0,
+    "abstract": "Lactic acid is one of the backbone organic acids in Chinese baijiu. Its content affects both the fermentation process and the flavor and quality of baijiu. However, contribution of different microorganisms to lactic acid synthesis and the metabolism of lactic acid during strong-flavor baijiu fermentation have not yet been clarified. In this study, microbes and pathways involved in lactate synthesis during strong-flavor baijiu fermentation were revealed by RNA-seq. It was found that lactate was synthesized under microaerobic and anaerobic conditions, and both nitrogen and carbon metabolisms were involved. In the process of nitrogen metabolism, Acetobacter malorum, Acetobacter pasteurianus, Komagataeibacter xylinus, Pichia membranifaciens and Saccharomyces cerevisiae synthesized D-lactate. Torulaspora delbrueckii synthesized lactate through homolactic fermentation under microaerobic condition. In the process of strong-flavor baijiu fermentation, lactate is mainly synthesized by Lactobacillus through heterolactic fermentation. Lactobacillus ozensis and Lactobacillus diolivorans were identified as two major lactate producers and they synthesized D-lactate under anaerobic condition. L-lactate could be synthesized by T. delbrueckii, L. ozensis and Lactobacillus acetotolerans. The results demonstrated a comprehensive and clarified mechanism of lactic acid synthesis during strong-flavor baijiu fermentation, and could provide a theoretical basis for regulation of lactic acid synthesis in the process of baijiu fermentation.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "Lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "D-lactate"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "L-lactate"
+      },
+      {
+        "id": "E4",
+        "type": "Microorganism",
+        "text": "Acetobacter malorum"
+      },
+      {
+        "id": "E5",
+        "type": "Microorganism",
+        "text": "Acetobacter pasteurianus"
+      },
+      {
+        "id": "E6",
+        "type": "Microorganism",
+        "text": "Komagataeibacter xylinus"
+      },
+      {
+        "id": "E7",
+        "type": "Microorganism",
+        "text": "Pichia membranifaciens"
+      },
+      {
+        "id": "E8",
+        "type": "Microorganism",
+        "text": "Saccharomyces cerevisiae"
+      },
+      {
+        "id": "E9",
+        "type": "Microorganism",
+        "text": "Torulaspora delbrueckii"
+      },
+      {
+        "id": "E10",
+        "type": "Microorganism",
+        "text": "Lactobacillus"
+      },
+      {
+        "id": "E11",
+        "type": "Microorganism",
+        "text": "Lactobacillus ozensis"
+      },
+      {
+        "id": "E12",
+        "type": "Microorganism",
+        "text": "Lactobacillus diolivorans"
+      },
+      {
+        "id": "E13",
+        "type": "Microorganism",
+        "text": "Lactobacillus acetotolerans"
+      },
+      {
+        "id": "E14",
+        "type": "Production Process",
+        "text": "homolactic fermentation"
+      },
+      {
+        "id": "E15",
+        "type": "Production Process",
+        "text": "heterolactic fermentation"
+      },
+      {
+        "id": "E16",
+        "type": "Production Conditions",
+        "text": "microaerobic conditions"
+      },
+      {
+        "id": "E17",
+        "type": "Production Conditions",
+        "text": "anaerobic conditions"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E10"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E4"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E9"
+      },
+      {
+        "id": "R8",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E11"
+      },
+      {
+        "id": "R9",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E12"
+      },
+      {
+        "id": "R10",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E9"
+      },
+      {
+        "id": "R11",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E11"
+      },
+      {
+        "id": "R12",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E13"
+      },
+      {
+        "id": "R13",
+        "type": "performed_under",
+        "head": "E14",
+        "tail": "E16"
+      },
+      {
+        "id": "R14",
+        "type": "performed_under",
+        "head": "E15",
+        "tail": "E17"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "abstract": "Nitrogen additive is an important factor for chiral lactic acid fermentation for low-cost and high optical purity of final chiral lactic acid product. This study tried to formulate a low-cost and racemic lactic acids -free nitrogen ingredient for lactic acid bacterium strain using wheat straw as carbon source. Eight available plant proteins were evaluated as potential nitrogen additives for chiral lactic acid fermentation by proteinase catalyzed hydrolysis to release the free amino acids and short peptides. Soybean meal was selected as the most promising nitrogen additive by its high protein content and lactic acids free composition. The plant proteins derived nitrogen additives was found that the inherent deficiency of amino acids in plant proteins led to the insufficient lactic acid fermentation. A minimal yeast extract was added to the plant protein hydrolysates to compensate the amino acid deficiency, and the use of the combinational nitrogen ingredients resulted in the final cellulosic Llactic acid titer reached 122.9 +/- 0.4 g/L with the yield of 88.1% and the optical purity of 99.7% using wheat straw feedstock. Comparing with yeast extract as nitrogen additive, the combinational ingredients substituted 75% of yeast extract with 56.7% cost reduction. This study provides a cost-effective solution of nitrogen ingredients for cellulosic chiral lactic acid production in industrial biorefinery process.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "chiral lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "wheat straw"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Lactic acid bacterium strain"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "plant proteins"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "soybean meal"
+      },
+      {
+        "id": "E6",
+        "type": "Substrate",
+        "text": "yeast extract"
+      },
+      {
+        "id": "E7",
+        "type": "Product",
+        "text": "cellulosic L-lactic acid"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "122.9 +/- 0.4 g/L"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "88.1% yield"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "99.7% optical purity"
+      },
+      {
+        "id": "E11",
+        "type": "Production Conditions",
+        "text": "proteinase catalyzed hydrolysis"
+      },
+      {
+        "id": "E12",
+        "type": "Production Process",
+        "text": "cellulosic chiral lactic acid production"
+      },
+      {
+        "id": "E13",
+        "type": "Production Conditions",
+        "text": "industrial biorefinery process"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E12",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E12",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E12",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E7",
+        "tail": "E2"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E7",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E7",
+        "tail": "E9"
+      },
+      {
+        "id": "R8",
+        "type": "has_yield",
+        "head": "E7",
+        "tail": "E10"
+      },
+      {
+        "id": "R9",
+        "type": "performed_under",
+        "head": "E12",
+        "tail": "E11"
+      },
+      {
+        "id": "R10",
+        "type": "performed_under",
+        "head": "E12",
+        "tail": "E13"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "abstract": "Lactic acid fermentation is one of the oldest and most commonly used methods of bioconservation. This process is widely used for food preservation and also for a production technique that relies on the metabolism of lactic acid bacteria (LAB) to convert carbohydrates into lactic acid. This fermentation imparts unique flavors and texture of foods, extends their shelf life, and can offer health benefits. There are both traditional and new microorganisms involved in the lactic acid fermentation of food. The current review outlines the issues of fermented foods. Based on traditional fermentation methods, a broad panorama of various food products is presented, with the microorganisms involved. The methods of both traditional fermentation (spontaneous and back-slopping) as well as the importance and application of starter cultures in mass food production are presented. Currently, based on the results of scientific research, the health-promoting effect of fermented foods is becoming more and more important. This is due to the presence of probiotic microorganisms that are naturally presented or may be added to them, as starter cultures or additives, and from the presence of prebiotics and postbiotics. New innovative methods of using probiotic microorganisms open up new and broad perspectives for fermented functional foods.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Lactic acid bacteria (lab)"
+      },
+      {
+        "id": "E3",
+        "type": "Substrate",
+        "text": "carbohydrates"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "lactic acid fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Product Application",
+        "text": "food preservation"
+      },
+      {
+        "id": "E6",
+        "type": "Product Application",
+        "text": "health benefits"
+      },
+      {
+        "id": "E7",
+        "type": "Product Application",
+        "text": "health-promoting effect of fermented foods"
+      },
+      {
+        "id": "E8",
+        "type": "Microorganism",
+        "text": "Probiotic microorganisms"
+      },
+      {
+        "id": "E9",
+        "type": "Product Application",
+        "text": "fermented functional foods"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R4",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E7"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "abstract": "Lactic acid (LA) plays a crucial role in the silage process, which occurs through LA fermentation. Consequently, there is a strong correlation between lactic acid production and the efficiency of the silage. However, traditional methods face challenges like long fermentation times, low acid production, and unstable quality, limiting agricultural preservation. This paper aims to explore innovations in lactic acid production technologies and show how these technologies have driven the development of silage fermentation for agricultural conservation. First, the important role of LA in agricultural preservation and the limitations of traditional silage techniques are presented. Next, advancements in LA production methods are thoroughly examined, covering the selection of microbial strains and the substitution of fermentation substrates. Following this, new technologies for silage fermentation are explored, drawing from innovations in LA production. These include the selection of LA strains, optimization of fermentation conditions, and improvements in fermentation techniques. These innovations have proven effective in increasing LA production, improving feed quality, extending shelf life, and providing new solutions to enhance agricultural production and sustainability.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "Lactic acid (LA)"
+      },
+      {
+        "id": "E2",
+        "type": "Product Application",
+        "text": "silage process"
+      },
+      {
+        "id": "E3",
+        "type": "Production Process",
+        "text": "LA fermentation"
+      },
+      {
+        "id": "E4",
+        "type": "Product Application",
+        "text": "agricultural preservation"
+      },
+      {
+        "id": "E5",
+        "type": "Production Conditions",
+        "text": "long fermentation times"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "low acid production"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "unstable quality"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "performed_under",
+        "head": "E3",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E3",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "performed_under",
+        "head": "E3",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E4"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "abstract": "Background Lactic acid is one of the most important organic acids, with various applications in the food, beverage, pharmaceutical, cosmetic, and chemical industries. Optically pure forms of L- and D-lactic acid produced via microbial fermentation play an important role in the synthesis of biodegradable polylactic acid. Alternative substrates, including by-products and residues from the agro-food industry, provide a cost-effective solution for lactic acid production and are a promising avenue for the circular economy.Results In this study, the transcription factor (TF)-based whole-cell biosensor strategy was developed for the L- and D-lactic acid determination. It was cross validated with commonly used high-performance liquid chromatography and enzymatic methods. The utility of biosensors as an efficient analytical tool was demonstrated by their application for the lactic acid determination and fermentation improvement. We explored the ability of Lacticaseibacillus paracasei subsp. paracasei, Lactobacillus delbrueckii subsp. lactis, and Lactobacillus amylovorus to biosynthesize optically pure L-lactic acid, D-lactic acid or mixture of both from organic-rich residual fraction (ORRF), a waste of glucose syrup production from wheat starch. The fermentation of this complex industrial waste allowed the production of lactic acid without additional pretreatment obtaining yields from 0.5 to 0.9 Cmol/Cmol glucose.Conclusions This study highlights the utility of whole cell biosensors for the determination of L- and D-forms of lactic acid. The fermentation of L-lactic acid, D-lactic acid and mixture of both by L. paracasei, L. lactis, and L. amylovorus, respectively, was demonstrated using waste of glucose syrup production, the ORRF.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "Lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "L-lactic acid"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "D-lactic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Microorganism",
+        "text": "Lacticaseibacillus paracasei subsp. paracasei"
+      },
+      {
+        "id": "E5",
+        "type": "Microorganism",
+        "text": "Lactobacillus delbrueckii subsp. lactis"
+      },
+      {
+        "id": "E6",
+        "type": "Microorganism",
+        "text": "Lactobacillus amylovorus"
+      },
+      {
+        "id": "E7",
+        "type": "Substrate",
+        "text": "organic-rich residual fraction (ORRF)"
+      },
+      {
+        "id": "E8",
+        "type": "Substrate",
+        "text": "glucose"
+      },
+      {
+        "id": "E9",
+        "type": "Production Process",
+        "text": "microbial fermentation"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "0.5 to 0.9 Cmol/Cmol glucose g/L"
+      },
+      {
+        "id": "E11",
+        "type": "Product Application",
+        "text": "synthesis of biodegradable polylactic acid"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E4"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E5"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E9",
+        "tail": "E7"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E8"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E10"
+      },
+      {
+        "id": "R7",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E11"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "abstract": "Lactic acid bacteria (LAB) fermentation is frequently employed to improve the nutritional, functional, and sensory characteristics of foods. Our study explored the effects of co-fermentation with Lacticaseibacillus paracasei ZH8 and Lactococcus lactis subsp. lactis YM313 on the physicochemical properties, antioxidant activity, and metabolomic profiles of wolfberry-longan juice (WLJ). Fermentation was carried out at 35 degrees C for 15 h. The results suggest that WLJ is a favorable substrate for LAB growth, reaching a total viable count exceeding 8 log CFU/mL after fermentation. LAB fermentation increased acidity, reduced the sugar content, and significantly impacted the juice color. The total phenolic and flavonoid contents of the WLJ and the antioxidant capacities based on 2,2-diphenyl-1-picrylhydrazyl (DPPH), ABTS radical scavenging abilities and FRAP were significantly improved by LAB fermentation. Nontargeted metabolomics analysis suggested that the contents of small molecule substances in WLJ were considerably affected by LAB fermentation. A total of 374 differential metabolites were identified in the juice before and after fermentation, with 193 significantly upregulated metabolites and 181 siginificantly downregulated metabolites. The regulation of metabolites is important for improving the flavor and functions of juices, such as L-eucylproline, Isovitexin, Netivudine, 3-Phenyllactic acid, vanillin, and ethyl maltol, ect. This study provides a theoretical foundation for developing plant-based foods fermented with LAB.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lacticaseibacillus paracasei zh8"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Lactococcus lactis subsp. lactis ym313"
+      },
+      {
+        "id": "E3",
+        "type": "Substrate",
+        "text": "wolfberry-longan juice (WLJ)"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "co-fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Production Conditions",
+        "text": "35 degrees c for 15 h"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "total viable count exceeding 8 log CFU/mL g/L"
+      },
+      {
+        "id": "E7",
+        "type": "Product",
+        "text": "L-eucylproline"
+      },
+      {
+        "id": "E8",
+        "type": "Product",
+        "text": "Isovitexin"
+      },
+      {
+        "id": "E9",
+        "type": "Product",
+        "text": "Netivudine"
+      },
+      {
+        "id": "E10",
+        "type": "Product",
+        "text": "3-Phenyllactic acid"
+      },
+      {
+        "id": "E11",
+        "type": "Product",
+        "text": "vanillin"
+      },
+      {
+        "id": "E12",
+        "type": "Product",
+        "text": "ethyl maltol"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E3"
+      },
+      {
+        "id": "R2",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E5"
+      },
+      {
+        "id": "R3",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E6"
+      },
+      {
+        "id": "R4",
+        "type": "produced_by",
+        "head": "E7",
+        "tail": "E1"
+      },
+      {
+        "id": "R5",
+        "type": "produced_by",
+        "head": "E7",
+        "tail": "E2"
+      },
+      {
+        "id": "R6",
+        "type": "produced_by",
+        "head": "E8",
+        "tail": "E1"
+      },
+      {
+        "id": "R7",
+        "type": "produced_by",
+        "head": "E8",
+        "tail": "E2"
+      },
+      {
+        "id": "R8",
+        "type": "produced_by",
+        "head": "E9",
+        "tail": "E1"
+      },
+      {
+        "id": "R9",
+        "type": "produced_by",
+        "head": "E9",
+        "tail": "E2"
+      },
+      {
+        "id": "R10",
+        "type": "produced_by",
+        "head": "E10",
+        "tail": "E1"
+      },
+      {
+        "id": "R11",
+        "type": "produced_by",
+        "head": "E10",
+        "tail": "E2"
+      },
+      {
+        "id": "R12",
+        "type": "produced_by",
+        "head": "E11",
+        "tail": "E1"
+      },
+      {
+        "id": "R13",
+        "type": "produced_by",
+        "head": "E11",
+        "tail": "E2"
+      },
+      {
+        "id": "R14",
+        "type": "produced_by",
+        "head": "E12",
+        "tail": "E1"
+      },
+      {
+        "id": "R15",
+        "type": "produced_by",
+        "head": "E12",
+        "tail": "E2"
+      },
+      {
+        "id": "R16",
+        "type": "derived_from",
+        "head": "E7",
+        "tail": "E3"
+      },
+      {
+        "id": "R17",
+        "type": "derived_from",
+        "head": "E8",
+        "tail": "E3"
+      },
+      {
+        "id": "R18",
+        "type": "derived_from",
+        "head": "E9",
+        "tail": "E3"
+      },
+      {
+        "id": "R19",
+        "type": "derived_from",
+        "head": "E10",
+        "tail": "E3"
+      },
+      {
+        "id": "R20",
+        "type": "derived_from",
+        "head": "E11",
+        "tail": "E3"
+      },
+      {
+        "id": "R21",
+        "type": "derived_from",
+        "head": "E12",
+        "tail": "E3"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "abstract": "Dark fermentation in mixed cultures has been extensively studied due to its great potential for sustainable hydrogen production from organic wastes. However, microbial composition, substrate competition, and inhibition by fermentation products can affect hydrogen yield and production rates. Lactic acid bacteria have been identified as the key organisms in this process. On one hand, lactic acid bacteria can efficiently compete for carbohydrate rich substrates, producing lactic acid and secreting bacteriocins that inhibit the growth of hydrogen-producing bacteria, thereby decreasing hydrogen production. On the other hand, due to their metabolic capacity and synergistic interactions with certain hydrogen-producing bacteria, they contribute positively in several ways, for example by providing lactic acid as a substrate for hydrogen generation. Analyzing different perspectives about the role of lactic acid bacteria in hydrogen production by dark fermentation, a literature review was done on this topic. This review article shows a comprehensive view to understand better the role of these bacteria and their influence on the process efficiency, either as competitors or as contributors to hydrogen production by dark fermentation.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lactic acid bacteria"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "hydrogen"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "carbohydrate rich substrates"
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "dark fermentation"
+      },
+      {
+        "id": "E6",
+        "type": "Production Conditions",
+        "text": "in mixed cultures"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "hydrogen yield"
+      },
+      {
+        "id": "E8",
+        "type": "Product Application",
+        "text": "sustainable hydrogen production from organic wastes"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E1"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "derived_from",
+        "head": "E2",
+        "tail": "E4"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E3",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E6"
+      },
+      {
+        "id": "R7",
+        "type": "applied_in",
+        "head": "E3",
+        "tail": "E8"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "abstract": "Amino acids, particularly the ones that cannot be synthesised during fermentation, are reportedly to be key nutrients for anaerobic fermentation processes, and some of the acids are also intermediate products of anaerobic fermentation of protein-rich waste. To date, particularly, there is a lack of research on the effects of some amino acids, such as cysteine, glycine, aspartic acid, and valine, on lactic production from the fermentation of food waste and also the mechanisms involved in the process. Thus, this study investigated the effects of the four different amino acids on lactic acid production during the acidic anaerobic fermentation of food waste. Firstly, batch experiments on synthetic food waste at different pHs (4.0, 5.0, and 6.0) were executed. The results harvested in this study showed that higher LA concentrations and yields could be obtained at pH 5.0 and pH 6.0, compared with those at pH 4.0. The yield of lactic acid was slightly lower at pH 5.0 than at pH 6.0. Furthermore, caustic consumption at pH 5.0 was much lower. Therefore, we conducted batch experiments with additions of different amino acids (cysteine, glycine, aspartic acid, and valine) under pH 5.0. The additions of the four different amino acids showed different or even opposite influences on LA production. Glycine and aspartic acids presented no noticeable effects on lactic acid production, but cysteine evidently enhanced the lactic acid yield of food waste by 13%. Cysteine addition increased alpha-glucosidase activity and hydrolysis rate and simultaneously enhanced the abundance of Lactobacillus at the acidification stage as well as lactate dehydrogenase, which also all favoured lactic acid production. However, the addition of valine evidently reduced lactic acid yield by 18%, and the results implied that valine seemingly inhibited the conversion of carbohydrate. In addition, the low abundance of Lactobacillus was observed in the tests with valine, which appeared to be detrimental to lactic acid production. Overall, this study provides a novel insight into the regulation of lactic acid production from anaerobic fermentation of food waste by adding amino acids under acidic fermentation conditions.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 8,
+    "abstract": "The demand for lactic acid and lactic acid-derived products in the food, pharmaceutical, and cosmetic industries is increasing year by year. In recent decades, the synthesis of lactic acid by microbials has gained much attention from scientists due to the superior optical purity of the product, its low production costs, and its higher production efficiency compared to chemical synthesis. Microbial fermentation involves the selection of feedstock, strains, and fermentation modes. Each step can potentially affect the yield and purity of the final product. Therefore, there are still many critical challenges in lactic acid production. The costs of feedstocks and energy; the inhibition of substrates and end-product; the sensitivity to the inhibitory compounds released during pretreatment; and the lower optical purity are the main obstacles hindering the fermentation of lactic acid. This review highlights the limitations and challenges of applying microbial fermentation in lactic acid production. In addition, corresponding solutions to these difficulties are summarized in order to provide some guidance for the industrial production of lactic acid.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "lactic acid-derived products"
+      },
+      {
+        "id": "E3",
+        "type": "Product Application",
+        "text": "food"
+      },
+      {
+        "id": "E4",
+        "type": "Product Application",
+        "text": "pharmaceutical"
+      },
+      {
+        "id": "E5",
+        "type": "Product Application",
+        "text": "cosmetic industries"
+      },
+      {
+        "id": "E6",
+        "type": "Production Process",
+        "text": "synthesis of lactic acid by microbials"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "higher production efficiency"
+      },
+      {
+        "id": "E8",
+        "type": "Production Process",
+        "text": "chemical synthesis"
+      },
+      {
+        "id": "E9",
+        "type": "Substrate",
+        "text": "feedstock"
+      },
+      {
+        "id": "E10",
+        "type": "Microorganism",
+        "text": "Strains"
+      },
+      {
+        "id": "E11",
+        "type": "Production Process",
+        "text": "fermentation modes"
+      },
+      {
+        "id": "E12",
+        "type": "Yield",
+        "text": "yield"
+      },
+      {
+        "id": "E13",
+        "type": "Yield",
+        "text": "purity"
+      },
+      {
+        "id": "E14",
+        "type": "Production Conditions",
+        "text": "pretreatment"
+      },
+      {
+        "id": "E15",
+        "type": "Production Conditions",
+        "text": "inhibitory compounds"
+      },
+      {
+        "id": "E16",
+        "type": "Yield",
+        "text": "optical purity"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R2",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R3",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E6",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "uses_substrate",
+        "head": "E6",
+        "tail": "E9"
+      },
+      {
+        "id": "R9",
+        "type": "has_yield",
+        "head": "E6",
+        "tail": "E12"
+      },
+      {
+        "id": "R10",
+        "type": "has_yield",
+        "head": "E6",
+        "tail": "E13"
+      },
+      {
+        "id": "R11",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E14"
+      },
+      {
+        "id": "R12",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E15"
+      },
+      {
+        "id": "R13",
+        "type": "has_yield",
+        "head": "E6",
+        "tail": "E16"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "abstract": "The lack of electron donors is one of the key factors hindering hexanoic acid production from anaerobic fermentation. In this study, three different types of lactic acids were supplemented as exogenous electron donors to the anaerobic fermentation system of Chinese cabbage waste (CCW). The yields of hexanoic acid in the reactors supplemented with CCW lactic acid pre-fermentation broth (PFB), lactic acid diluent (LAD) and chemical lactic acid (LA) were 6996.8 mg COD/L, 4534.8 mg COD/L and 6777.1 mg COD/L, respectively. Compared with the reactor supplemented with LA, the electron efficiency of hexanoic acid in reactor supplemented with PFB increased by 188 %. Supplementing PFB shifted the microbial communities towards a direction favorable to hydrolysis and chain elongation, thereby facilitating the synthesis of hexanoic acid.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 10,
+    "abstract": "The development of biotechnological lactic acid production has attracted attention to the potential production of an optically pure isomer of lactic acid, although the relationship between fermentation and the biosynthesis of highly optically pure d-lactic acid remains poorly understood. Sporolactobacillus terrae SBT-1 is an excellent d-lactic acid producer that depends on cultivation conditions. Herein, three enzymes responsible for synthesizing optically pure d-lactic acid, including d-lactate dehydrogenase (D-LDH; encoded by ldhDs), l-lactate dehydrogenase (L-LDH; encoded by ldhLs), and lactate racemase (Lar; encoded by larA), were quantified under different organic nitrogen sources and concentration to study the relationship between fermentation conditions and synthesis pathway of optically pure lactic acid. Different organic nitrogen sources and concentrations significantly affected the quantity and quality of d-lactic acid produced by strain SBT-1 as well as the synthetic optically pure lactic acid pathway. Yeast extract is a preferred organic nitrogen source for achieving high catalytic efficiency of d-lactate dehydrogenase and increasing the transcription level of ldhA2, indicating that this enzyme plays a major role in d-lactic acid formation in S. terrae SBT-1. Furthermore, lactate racemization activity could be regulated by the presence of d-lactic acid. The results of this study suggest that specific nutrient requirements are necessary to achieve a stable and highly productive fermentation process for the d-lactic acid of an individual strain.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 11,
+    "abstract": "This study aimed to develop a composite starter for producing kombucha by isolating lactic acid bacteria and yeast from various sources and confirming their fermentation characteristics. The Leuconostoc mesenteroides SFT-45 strain of lactic acid bacteria exhibited consistent fermentation traits and growth across pH, titratable acidity, and cell count, even with temperature fluctuations. Saccharomyces cerevisiae SFT-71 strain exhibited excellent acid resistance and is expected to produce alcohol in acidic environments consistently. Based on the results of this study, it is concluded that these two strains are suitable for symbiotic fermentation in kombucha production. Conducting research on the complex fermentation of these strains, including acetic acid bacteria (Acetobacter pasteurianus SFT-18 and Gluconobacter oxydans SFT-27), which were selected through prior research, and determining the methods and ratios for strain inoculation is planned for the future.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 12,
+    "abstract": "Lactic acid is an essential platform chemical with various applications in the chemicals, food, pharmaceutical, and cosmetic industries. Currently, the demand for lactic acid is driven by the role of lactic acid as the starting material for the production of bioplastic polylactide. Microbial fermentation for lactic acid production is favored due to the production of enantiomerically pure lactic acid required for polylactide synthesis, as opposed to the racemic mixture obtained via chemical synthesis. The utilization of first-generation feedstock for commercial lactic acid production is challenged by feedstock costs and sustainability issues. Macroalgae are photosynthetic benthic aquatic plants that contribute tremendously towards carbon capture with subsequent carbon-rich biomass production. Macroalgae are commercially cultivated to extract hydrocolloids, and recent studies have focused on applying biomass as a fermentation feedstock. This review provides comprehensive information on the design and development of sustainable and cost-effective, algae-based lactic acid production. The central carbon regulation in lactic acid bacteria and the metabolism of seaweed-derived sugars are described. An exhaustive compilation of lactic acid fermentation of macroalgae hydrolysates revealed that lactic acid bacteria can effectively ferment the mixture of sugars present in the hydrolysate with comparable yields. The",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 13,
+    "abstract": "Lactic acid production through fermentation is an established technology, however, improvements are necessary to reduce the process costs and to decrease its market price. Lactic acid is used in many industrial sectors and its market has increased in the last decade for its use as the raw material for polylactic acid product. Using food waste as a cheap and renewable substrate, as well as fermentation at uncontrolled pH, helps to make the production cheaper and to simplify the downstream purification process. Lactic acid production at acidic conditions and the role of varying organic loading rate (OLR) and hydraulic retention time (HRT) were tested in two different semicontinuous batch fermentation systems. Reactor performances indicated that lactic acid fermentation was still possible at pH < 3.5 and even up to a pH of 2.95. The highest lactic acid production was recorded at 14-day HRT, 2.14 g VS/L.day OLR, and pH 3.11 with a maximum lactic acid concentration of 8.72 g/L and a relative yield of 0.82 g lactate/g carbohydrates. The fermentation microbial community was dominated by Lactobacillus strains, the organism mainly responsible for lactic acid conversion from carbohydrates. This study shows that low pH fermentation is a key parameter to improve lactic acid production from food waste in a semicontinuous system. Acidic pH favored both the selection of Lactobacillus strains and inhibited VFA producers from utilizing lactic acid as primary substrate, thus promoting the accumulation of lactic acid. Finally, production yields tend to decrease with high OLR and low HRT, while lactic acid production rates showed the opposite trend.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "Lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product Application",
+        "text": "polylactic acid product"
+      },
+      {
+        "id": "E3",
+        "type": "Substrate",
+        "text": "food waste"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "semicontinuous batch fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Production Conditions",
+        "text": "uncontrolled ph"
+      },
+      {
+        "id": "E6",
+        "type": "Production Conditions",
+        "text": "ph < pH 3.pH 5"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "ph of pH 2.pH 95"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "ph 3.11"
+      },
+      {
+        "id": "E9",
+        "type": "Production Conditions",
+        "text": "14-day hydraulic retention time (hrt)"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "2.14 g vs/l.day organic loading rate (olr)"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "maximum lactic acid concentration of 8.72 g/L"
+      },
+      {
+        "id": "E12",
+        "type": "Yield",
+        "text": "relative yield of 0.82 g lactate/g carbohydrates g/L"
+      },
+      {
+        "id": "E13",
+        "type": "Microorganism",
+        "text": "Lactobacillus strains"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E13"
+      },
+      {
+        "id": "R2",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E3"
+      },
+      {
+        "id": "R4",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E7"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E8"
+      },
+      {
+        "id": "R8",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E9"
+      },
+      {
+        "id": "R9",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E10"
+      },
+      {
+        "id": "R10",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E11"
+      },
+      {
+        "id": "R11",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E12"
+      },
+      {
+        "id": "R12",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E2"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "abstract": "Lactic acid is an important industrial precursor; however, high substrate costs are a major challenge in microbial fermentation-based lactic acid production. Coffee waste is a sustainable feedstock alternative for lactic acid production via microbial fermentation. Herein, the feasibility of coffee waste as a feedstock was explored by employing appropriate pretreatment methods and optimizing enzyme combinations. Coffee waste pretreatment with hydrogen peroxide and acetic acid along with a combination of Viscozyme L, Celluclast 1.5 L, and Pectinex Ultra SP-L achieved the 78.9 % sugar conversion rate at a substrate concentration of 4 % (w/v). Lactiplantibacillus plantarum WiKim0126-induced fermentation with a 4 % solid loading yielded a lactic acid concentration of 22.8 g/L (99.6 % of the theoretical maximum yield) and productivity of 0.95 g/L/h within 24 h. These findings highlight the viability of coffee waste as an eco-friendly resource for sustainable lactic acid production.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "coffee waste"
+      },
+      {
+        "id": "E3",
+        "type": "Production Process",
+        "text": "microbial fermentation"
+      },
+      {
+        "id": "E4",
+        "type": "Production Conditions",
+        "text": "4 % (w/v) substrate concentration"
+      },
+      {
+        "id": "E5",
+        "type": "Production Conditions",
+        "text": "78.9 % sugar conversion rate"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "22.8 g/L lactic acid concentration"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "99.6 % of the theoretical maximum yield"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "0.95 g/L/h productivity"
+      },
+      {
+        "id": "E9",
+        "type": "Microorganism",
+        "text": "Lactiplantibacillus plantarum wikim0126"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "within 24 h"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E9"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E3",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E3",
+        "tail": "E4"
+      },
+      {
+        "id": "R8",
+        "type": "performed_under",
+        "head": "E3",
+        "tail": "E5"
+      },
+      {
+        "id": "R9",
+        "type": "performed_under",
+        "head": "E3",
+        "tail": "E10"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "abstract": "Lactic acid plays an important role in industrial applications ranging from the food industry to life sciences. The growing demand for lactic acid creates an urgent need to find economical and sustainable substrates for lactic acid production. Agricultural waste is rich in nutrients needed for microbial growth. Fermentative production of lactic acid from non-food-competing agricultural waste could reduce the cost of lactic acid production while addressing environmental concerns. This work provided an overview of lactic acid fermentation from different agricultural wastes. Although conventional fermentation approaches have been widely applied for decades, there are ongoing efforts toward enhanced lactic acid fermentation to meet the requirements of industrial productions and applications. In addition, agricultural waste contains a large proportion of pentose sugars. Most lactic-acid-producing microorganisms cannot utilize such reducing sugars. Therefore, advanced fermentation techniques are also discussed specifically for using agricultural waste feedstocks. This review provides valuable references and technical supports for the industrialization of lactic acid production from renewable materials.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "agricultural waste"
+      },
+      {
+        "id": "E3",
+        "type": "Product Application",
+        "text": "industrial applications ranging from the food industry to life sciences"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "conventional fermentation approaches"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "pentose sugars"
+      },
+      {
+        "id": "E6",
+        "type": "Microorganism",
+        "text": "Lactic-acid-producing microorganisms"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E2"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "abstract": "Although xylo-oligosaccharides production from lignocelluloses via lactic acid hydrolysis is advantageous in terms of high yields with less by-products, the use of high purity lactic acid inevitably increases the cost of xylo-oligosaccharides production. The utilization of lactic acid-rich fermentation broth for xylo-oligosaccharides production can avoid the separation and purification of lactic acid. However, the feasibility of lactic acid-rich fermentation broth for xylo-oligosaccharides production from lignocelluloses was unclear. In this work, the re-sults indicated that the highest xylo-oligosaccharides yield of 72% was obtained from corncob by lactic acid-rich fermentation broth pretreatment and xylanase hydrolysis. Subsequently, monosaccharides-rich hydrolysate (90.9 g/L) was obtained from solid residues of corncob by cellulase hydrolysis. Lactic acid-rich fermentation broth was produced by Weizmannia coagulans fermentation of the monosaccharide-rich hydrolysate. Besides, the obtained xylo-oligosaccharides and lactic acid mixture might be used as feed additives, avoiding the purification and separation of lactic acid or xylo-oligosaccharides. Meanwhile, the production cost of feed grade xylo-oligosaccharides from this work was much lower than the current market price. Overall, this work proposed a new strategy for efficient and environmental-friendly production of xylo-oligosaccharides from corncob.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "xylo-oligosaccharides"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "lignocelluloses"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "corncob"
+      },
+      {
+        "id": "E5",
+        "type": "Product",
+        "text": "monosaccharides-rich hydrolysate"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "72%"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "90.9 g/L"
+      },
+      {
+        "id": "E8",
+        "type": "Microorganism",
+        "text": "Weizmannia coagulans"
+      },
+      {
+        "id": "E9",
+        "type": "Product Application",
+        "text": "feed additives"
+      },
+      {
+        "id": "E10",
+        "type": "Production Process",
+        "text": "lactic acid-rich fermentation broth pretreatment"
+      },
+      {
+        "id": "E11",
+        "type": "Production Process",
+        "text": "xylanase hydrolysis"
+      },
+      {
+        "id": "E12",
+        "type": "Production Process",
+        "text": "cellulase hydrolysis"
+      },
+      {
+        "id": "E13",
+        "type": "Product",
+        "text": "xylo-oligosaccharides and lactic acid mixture"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E10",
+        "tail": "E2"
+      },
+      {
+        "id": "R5",
+        "type": "uses_substrate",
+        "head": "E11",
+        "tail": "E4"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E5",
+        "tail": "E7"
+      },
+      {
+        "id": "R9",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E8"
+      },
+      {
+        "id": "R10",
+        "type": "uses_substrate",
+        "head": "E12",
+        "tail": "E4"
+      },
+      {
+        "id": "R11",
+        "type": "produced_by",
+        "head": "E13",
+        "tail": "E8"
+      },
+      {
+        "id": "R12",
+        "type": "applied_in",
+        "head": "E13",
+        "tail": "E9"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "abstract": "In this study, to improve the performance of bamboo binderless particleboard, the fermentation process of bamboo waste using three kinds of lactic acid bacteria was optimised. The effects of the ratio of mixed lactic acid bacteria and fermentation time on the performance of bamboo particles were investigated. The basic physical and mechanical properties of bamboo binderless particleboards was tested. The forming mechanism of the bamboo binderless particleboard was investigated. The results indicate that lactic acid bacterial fermentation caused in the degradation of bamboo components and the increase of lignin content. With the extension of fermentation time, pH of bamboo particles first decreased and then increased, and reached the lowest on the eight day of fermentation; the aerobic stability was greatly improved. Fermentation can also improve the strength and waterproofing performance of bamboo binderless particleboard. Lactobacillus buchneri has relatively good fermentation efficiency. Mixed lactic acid bacterial fermentation has a higher decomposition rate than single lactic acid bacterial fermentation. Improved physical and mechanical properties of bamboo binderless particleboard was obtained when the mixing ratio of Lactobacillus paracasei, Lactobacillus buchneri, and Lactobacillus plantarum was 1:2:1 and fermentation was carried out for eight days. Fermentation with lactic acid bacterial caused the degradation of bamboo components and the production of short-chain sugars, and promoted the formation of hydrogen bond and furfural during hot pressing, which contributed to the bonding of bamboo binderless particleboard.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lactobacillus buchneri"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Lactobacillus paracasei"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Lactobacillus plantarum"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "bamboo waste"
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "fermentation process"
+      },
+      {
+        "id": "E6",
+        "type": "Product",
+        "text": "short-chain sugars"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "fermentation for eight days"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "mixing ratio of lactobacillus paracasei, lactobacillus buchneri, and lactobacillus plantarum was 1:2:1"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "relatively good fermentation efficiency"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "higher decomposition rate"
+      },
+      {
+        "id": "E11",
+        "type": "Product Application",
+        "text": "improved physical and mechanical properties of bamboo binderless particleboard"
+      },
+      {
+        "id": "E12",
+        "type": "Product Application",
+        "text": "bonding of bamboo binderless particleboard"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E6",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E6",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E6",
+        "tail": "E3"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E4"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E6",
+        "tail": "E4"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E5",
+        "tail": "E10"
+      },
+      {
+        "id": "R8",
+        "type": "applied_in",
+        "head": "E6",
+        "tail": "E11"
+      },
+      {
+        "id": "R9",
+        "type": "applied_in",
+        "head": "E6",
+        "tail": "E12"
+      },
+      {
+        "id": "R10",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E7"
+      },
+      {
+        "id": "R11",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E8"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "abstract": "Symbiotic fermentation of lactic acid bacteria and Acetobacter orientalis intended to produce lactobionic acidenriched yoghurt was studied. Commercial lactic acid bacteria (1%) and A. orientalis (10, 15, 20%) were inoculated in milk and incubated at 30 degrees C for 16 h. Incubation parameters, including acidity, lactose conversion, and bacterial colony count, were analysed every 6th hour. Secondary fermentation parameters like acidification rate, bacterial growth rate, generation time and conversion rate of lactose to lactic acid and lactobionic acid were also estimated. The incubation time and A. orientalis level had significant (P < 0.05) effects on the incubation parameters of the lactobionic acid-enriched yoghurt during the incubation period. This study suggests 20% A. orientalis, 1% lactic bacteria inoculation and 30 degrees C/16 h incubation for yoghurt with higher lactobionic acid content.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lactic acid bacteria"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Acetobacter orientalis"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "lactobionic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Product",
+        "text": "yoghurt"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "milk"
+      },
+      {
+        "id": "E6",
+        "type": "Production Process",
+        "text": "symbiotic fermentation"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "30 degrees c for 16 h"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "higher lactobionic acid content"
+      },
+      {
+        "id": "E9",
+        "type": "Production Conditions",
+        "text": "20% a. orientalis"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "1% lactic bacteria inoculation"
+      },
+      {
+        "id": "E11",
+        "type": "Product Application",
+        "text": "lactobionic acid-enriched yoghurt"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E6",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "derived_from",
+        "head": "E3",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E8"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E7"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E9"
+      },
+      {
+        "id": "R8",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E10"
+      },
+      {
+        "id": "R9",
+        "type": "applied_in",
+        "head": "E4",
+        "tail": "E11"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "abstract": "Opuntia ficus-indica cladodes are by-products which contain high amounts of fibres, bioactive and functional compounds. Given their high annual productivity per hectare, cladodes represent a cheap and suitable substrate, usable for fermentation processes. We investigated their potential as a substrate for the growth and production of lactic acid from Lactobacillus acidophilus LA-5. A separate hydrolysis and fermentation was performed. The concentration of reducing sugars obtained after the dilute acid and enzymatic hydrolysis was 28.45 g/L. The lactobacillus count ranged from 6.03 to 8.1 log CFU/mL, whereas lactic acid yield and productivity were 0.63 g/g and 0.73 g/L h, respectively. The maximum lactic acid concentration was found to be 17.5 g/L. This study reports the possibility of using the O. ficus indica cladode for lactic acid production by LA-5 aiming to reduce costs for sustainable industrial production.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Substrate",
+        "text": "Opuntia ficus-indica cladodes"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Lactobacillus acidophilus la-5"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "separate hydrolysis and fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Yield",
+        "text": "0.63 g/g"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "0.73 g/L h"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "17.5 g/L"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "dilute acid and enzymatic hydrolysis"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "28.45 g/L"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E3",
+        "tail": "E1"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E3",
+        "tail": "E7"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E8"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "abstract": "Lactic acid is a valuable compound used in several industrial processes such as polymers, emulsifiers manufacturing, pharmaceutical, and cosmetic formulations. The present study aims to evaluate the potential use of food waste to produce lactic acid through fermentation, both by indigenous microbiota and by the bioaugmentation with two lactic acid bacteria, namely Lactobacillus plantarum BS17 and Lactobacillus casei BP2. Fermentation was studied both in batch and continuously fed anaerobic reactors at mesophilic conditions and a Response Surface Methodology approach was used to optimize the bioprocess performance and determine the environmental parameters (namely pH and time) that lead to the enhancement of lactic acid production during the batch fermentation by indigenous microorganisms. Results revealed an optimum set of conditions for lactic acid production at a pH value of 6.5 and a fermentation period of 3.5 days at 37 degrees C. Under these conditions lactic acid production reached a value of 23.07 g/L, which was very similar to the mathematically predicted ones, thus verifying the accuracy of the experimental design. This optimum set of conditions was further employed to examine the production of lactic acid under continuous fermentation operation. Furthermore, concentrations of volatile fatty acids and ethanol were monitored and found to be relatively low, with ethanol being the dominant by-product of fermentation, indicating the presence of heterofermentative bacteria in the food wastes. A final step of downstream process was performed resulting in the successful recovery of lactic acid with purity over 90%.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product Application",
+        "text": "polymers"
+      },
+      {
+        "id": "E3",
+        "type": "Product Application",
+        "text": "emulsifiers manufacturing"
+      },
+      {
+        "id": "E4",
+        "type": "Product Application",
+        "text": "pharmaceutical"
+      },
+      {
+        "id": "E5",
+        "type": "Product Application",
+        "text": "cosmetic formulations"
+      },
+      {
+        "id": "E6",
+        "type": "Substrate",
+        "text": "food waste"
+      },
+      {
+        "id": "E7",
+        "type": "Microorganism",
+        "text": "Lactobacillus plantarum bs17"
+      },
+      {
+        "id": "E8",
+        "type": "Microorganism",
+        "text": "Lactobacillus casei bp2"
+      },
+      {
+        "id": "E9",
+        "type": "Production Process",
+        "text": "batch fermentation"
+      },
+      {
+        "id": "E10",
+        "type": "Production Process",
+        "text": "continuously fed anaerobic reactors"
+      },
+      {
+        "id": "E11",
+        "type": "Production Conditions",
+        "text": "mesophilic conditions"
+      },
+      {
+        "id": "E12",
+        "type": "Production Conditions",
+        "text": "ph 6.5"
+      },
+      {
+        "id": "E13",
+        "type": "Production Conditions",
+        "text": "fermentation period of 3.5 days"
+      },
+      {
+        "id": "E14",
+        "type": "Production Conditions",
+        "text": "37 degrees c"
+      },
+      {
+        "id": "E15",
+        "type": "Yield",
+        "text": "23.07 g/L"
+      },
+      {
+        "id": "E16",
+        "type": "Product",
+        "text": "volatile fatty acids"
+      },
+      {
+        "id": "E17",
+        "type": "Product",
+        "text": "ethanol"
+      },
+      {
+        "id": "E18",
+        "type": "Product",
+        "text": "lactic acid with purity over 90%"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R2",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "uses_substrate",
+        "head": "E9",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "uses_substrate",
+        "head": "E10",
+        "tail": "E6"
+      },
+      {
+        "id": "R7",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R8",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E8"
+      },
+      {
+        "id": "R9",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R10",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E15"
+      },
+      {
+        "id": "R11",
+        "type": "performed_under",
+        "head": "E9",
+        "tail": "E11"
+      },
+      {
+        "id": "R12",
+        "type": "performed_under",
+        "head": "E9",
+        "tail": "E12"
+      },
+      {
+        "id": "R13",
+        "type": "performed_under",
+        "head": "E9",
+        "tail": "E13"
+      },
+      {
+        "id": "R14",
+        "type": "performed_under",
+        "head": "E9",
+        "tail": "E14"
+      },
+      {
+        "id": "R15",
+        "type": "performed_under",
+        "head": "E10",
+        "tail": "E11"
+      },
+      {
+        "id": "R16",
+        "type": "performed_under",
+        "head": "E10",
+        "tail": "E14"
+      },
+      {
+        "id": "R17",
+        "type": "produced_by",
+        "head": "E16",
+        "tail": "E7"
+      },
+      {
+        "id": "R18",
+        "type": "produced_by",
+        "head": "E16",
+        "tail": "E8"
+      },
+      {
+        "id": "R19",
+        "type": "produced_by",
+        "head": "E17",
+        "tail": "E7"
+      },
+      {
+        "id": "R20",
+        "type": "produced_by",
+        "head": "E17",
+        "tail": "E8"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "abstract": "To accelerate and stabilize lactic acid fermentation from food waste, three types of activated carbon, including honeycomb activated carbon, granular activated carbon, and powder activated carbon, were tested as additives in continuous food waste fermentation processes. The results showed that carbohydrate was the primary substrate for lactic acid production, but its conversion reached a high, stable level after a long period of microbial acclimation in the control system. Activated carbon, especially honeycomb activated carbon accelerated the stabilization of lactic acid fermentation and enhanced the tolerance of fermentation systems to a hostile and fluctuating environment. The addition of activated carbon increased the oxidation-reduction potential to approximately 100 mV and altered the microbial communities. Homolactic fermentation bacteria were dominant in all the systems, and the honeycomb activated carbon addition stimulated the growth of unclassified Lactobacillus and immobilized Lactobacillus panis with strong carbohydrate metabolism. In addition, powder activated carbon enhanced the degradation of protein due to the multiplying Pseudomonas. At the stable stage, the organic conversion rates were close in the control system and the systems with the activated carbon addition, and the lactic acid concentrations in these systems remained at 8000-10,000 mg/L. Considering the cost of the additives, honeycomb activated carbon is a good choice to stabilize lactic acid production from food waste. (C) 2021, The Society for Biotechnology, Japan. All rights reserved.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 22,
+    "abstract": "Lactic acid is an important biochemical product. With the global pollution caused by plastics, especially marine plastics, the demand for lactic acid to produce polylactic acid has rapidly increased. However, the high costs of raw materials and fermentation-separation processes have severely limited lactic acid production. In this study, the research trend on lactic acid fermentation in recent years was analyzed by a bibliometric survey, and the latest progress in lactic acid fermentation using different biomass stocks and microorganisms is summarized. The effects of different fermentation modes and fermentation-separation coupling methods on lactic acid fermentation were analyzed. Finally, microbial strains for cooperative fermentation and polysaccharide utilization are discussed. It is meaningful to develop environmentally friendly, cost-effective in situ product removal technologies, use lactic acid as an intermediate to higher value-added products, and co-produce lactic acid and other products based on a biorefinery model.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "polylactic acid"
+      },
+      {
+        "id": "E3",
+        "type": "Product Application",
+        "text": "produce polylactic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "different biomass stocks"
+      },
+      {
+        "id": "E5",
+        "type": "Microorganism",
+        "text": "Microbial strains"
+      },
+      {
+        "id": "E6",
+        "type": "Production Process",
+        "text": "lactic acid fermentation"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "fermentation-separation coupling methods"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "cooperative fermentation"
+      },
+      {
+        "id": "E9",
+        "type": "Production Conditions",
+        "text": "polysaccharide utilization"
+      },
+      {
+        "id": "E10",
+        "type": "Product Application",
+        "text": "environmentally friendly, cost-effective in situ product removal technologies"
+      },
+      {
+        "id": "E11",
+        "type": "Product Application",
+        "text": "use lactic acid as an intermediate to higher value-added products"
+      },
+      {
+        "id": "E12",
+        "type": "Product Application",
+        "text": "co-produce lactic acid and other products based on a biorefinery model"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E5"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E6",
+        "tail": "E4"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R5",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E9"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "abstract": "Lactic acid is the meekest hydroxyl carboxylic acid (2-hydroxy propionic acid) which is a colorless, odorless, hygroscopic, organic compound with no toxic effect, a very inevitable and versatile chemical used in the Food, cosmetics, textile, and pharmaceutical industries for very long years. Lactic acid was produced as non-racemic when specific microbial strains were used; therefore, microbial fermentation gained more attention. Albeit the substratum used for the microbial fermentation price is much exorbitant. Wherefore, identifying the best and cheap substrates is a bottleneck for the scientific community. Sugarcane molasses is the best source of components for microbial growth and cheap raw material for Lactic acid fermentation. This study produced sustainable lactic acid from sugarcane molasses by the Bacillus amyloliquefaciens J2V2AA strain with a higher production of 178 gm/L/24 h. The produced lactic acid was characterized and analyzed by UV-Visible Spectrum, FTIR Spectrum, TLC, and HPLC.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "Lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product Application",
+        "text": "Food"
+      },
+      {
+        "id": "E3",
+        "type": "Product Application",
+        "text": "cosmetics"
+      },
+      {
+        "id": "E4",
+        "type": "Product Application",
+        "text": "textile"
+      },
+      {
+        "id": "E5",
+        "type": "Product Application",
+        "text": "pharmaceutical industries"
+      },
+      {
+        "id": "E6",
+        "type": "Microorganism",
+        "text": "Bacillus amyloliquefaciens j2v2aa strain"
+      },
+      {
+        "id": "E7",
+        "type": "Substrate",
+        "text": "sugarcane molasses"
+      },
+      {
+        "id": "E8",
+        "type": "Production Process",
+        "text": "microbial fermentation"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "178 gm/L/24 h g/L"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E8",
+        "tail": "E7"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E9"
+      },
+      {
+        "id": "R5",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R6",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R7",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R8",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E5"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "abstract": "Lactic acid production from food waste via fermentation is environmentally sustainable. However, the characteristics of food waste fermentation to produce lactic acid are not well understood due to the complexity of food waste. This study aims to understand the effects of key variables on the characteristics of food waste fermentation to maximize lactic acid production. Food waste was enzymatically hydrolyzed and fermented by Lactobacillus pentosus. Key fermentation variables, including nitrogenous nutrient supplementation, initial sugar concentration, and pH, were investigated in batch fermentation to unveil their effects on fermentation titer, yield, and productivity. The results showed that supplementation of 0.25% (w/v%) yeast extract and peptone to the food waste fermentation media significantly improved fermentation titer and productivity, but further increase in the supplementation level did not improve fermentation. Increasing the initial sugar concentration from 40 g/L to 100 g/L increased the fermentation titer from 41.0 g/L to 93.0 g/L and productivity from 0.34 g/L/h to 0.76 g/L/h. pH 6.0 was the optimal pH for the fermentation. At the optimal conditions, food waste fermentation resulted in the highest fermentation titer, yield, and productivity of 106.7 g/L, 1.12 g/g, and 3.09 g/L/h, respectively. The high fermentation yield of 1.12 g/g might be explained by the extra lactic acid production from unidentified compounds in food waste hydrolysates. By applying fed-batch fermentation, the lactic acid concentration reached 157.0 g/L with a yield and overall productivity of 0.92 g/g and 2.0 g/L/h, respectively. Based on the mass balance, a total of 251 kg lactic acid was produced from 1000 kg food waste. Practical Application Food waste is one of the largest municipal solid wastes in the US, and most food waste ends up in landfills, causing significant economic losses and environmental concerns. In this study, we developed a fermentation process to convert food waste into biorenewable lactic acid and demonstrated that food waste is a superior feedstock for fermentation due to its embedded nutrients. Moreover, due to the embedded nutrients in food waste, the supplementation of yeast extract and peptone to fermentation can be reduced by over 50%, which can reduce the operating cost of lactic acid fermentation on an industrial scale.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "food waste"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Lactobacillus pentosus"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "batch fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "yeast extract"
+      },
+      {
+        "id": "E6",
+        "type": "Substrate",
+        "text": "peptone"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "supplementation of 0.25% (w/v%) yeast extract and peptone"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "initial sugar concentration 40 g/l"
+      },
+      {
+        "id": "E9",
+        "type": "Production Conditions",
+        "text": "initial sugar concentration 100 g/l"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "ph 6.0"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "1.12 g/g"
+      },
+      {
+        "id": "E12",
+        "type": "Yield",
+        "text": "0.92 g/g"
+      },
+      {
+        "id": "E13",
+        "type": "Production Process",
+        "text": "fed-batch fermentation"
+      },
+      {
+        "id": "E14",
+        "type": "Yield",
+        "text": "3.09 g/L/h"
+      },
+      {
+        "id": "E15",
+        "type": "Yield",
+        "text": "2.0 g/L/h"
+      },
+      {
+        "id": "E16",
+        "type": "Yield",
+        "text": "0.34 g/L/h"
+      },
+      {
+        "id": "E17",
+        "type": "Yield",
+        "text": "0.76 g/L/h"
+      },
+      {
+        "id": "E18",
+        "type": "Yield",
+        "text": "41.0 g/L"
+      },
+      {
+        "id": "E19",
+        "type": "Yield",
+        "text": "93.0 g/L"
+      },
+      {
+        "id": "E20",
+        "type": "Yield",
+        "text": "106.7 g/L"
+      },
+      {
+        "id": "E21",
+        "type": "Yield",
+        "text": "157.0 g/L"
+      },
+      {
+        "id": "E22",
+        "type": "Product Application",
+        "text": "convert food waste into biorenewable lactic acid"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E11"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E12"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E13",
+        "tail": "E14"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E13",
+        "tail": "E15"
+      },
+      {
+        "id": "R8",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E16"
+      },
+      {
+        "id": "R9",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E17"
+      },
+      {
+        "id": "R10",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E18"
+      },
+      {
+        "id": "R11",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E19"
+      },
+      {
+        "id": "R12",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E20"
+      },
+      {
+        "id": "R13",
+        "type": "has_yield",
+        "head": "E13",
+        "tail": "E21"
+      },
+      {
+        "id": "R14",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E22"
+      },
+      {
+        "id": "R15",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E7"
+      },
+      {
+        "id": "R16",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E8"
+      },
+      {
+        "id": "R17",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E9"
+      },
+      {
+        "id": "R18",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E10"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "abstract": "Anaerobic fermentation is a critical approach for the efficient recycling of herbal medicinal waste. During fermentation, micro aeration, feedstock properties, and additives significantly influence performance. This study investigated strategies to enhance lactic acid production during the anaerobic fermentation of red clover by incorporating herbal waste Anisodus tanguticus (AT) and Rhodiola rosea (RS) and Lactiplantibacillus plantarum (LP), combined with micro aeration during the bottleneck phase of fermentation. Results showed that LP and AT exhibited a synergistic effect, increasing lactic acid content by 14.35%. Conversely, RS promoted the growth of lactic acid-consuming bacteria (e.g., Hafnia alvei), reducing lactic acid production, although this inhibitory effect was alleviated by LP inoculation, resulting in an 11.11% increase in lactic acid yield. Targeted micro aeration significantly enhanced carbohydrate metabolism increased the abundance of polysaccharide-degrading enzyme genes and boosted lactic acid content by 38.49%-74.33%. However, prolonged aeration activated aerobic bacteria, leading to decreased lactic acid production. These findings highlight the potential of combining targeted micro aeration with herbal waste interventions to overcome fermentation bottlenecks, enhance lactic acid production, and provide innovative solutions for sustainable herbal waste management.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lactiplantibacillus plantarum (lp)"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Hafnia alvei"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "red clover"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "herbal waste Anisodus tanguticus (AT)"
+      },
+      {
+        "id": "E6",
+        "type": "Substrate",
+        "text": "Rhodiola rosea (RS)"
+      },
+      {
+        "id": "E7",
+        "type": "Production Process",
+        "text": "anaerobic fermentation"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "micro aeration"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "14.35%"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "11.11%"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "38.49%-74.33%"
+      },
+      {
+        "id": "E12",
+        "type": "Product Application",
+        "text": "sustainable herbal waste management"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E7",
+        "tail": "E4"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E7",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E7",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E3",
+        "tail": "E4"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E3",
+        "tail": "E9"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E3",
+        "tail": "E10"
+      },
+      {
+        "id": "R8",
+        "type": "has_yield",
+        "head": "E3",
+        "tail": "E11"
+      },
+      {
+        "id": "R9",
+        "type": "performed_under",
+        "head": "E7",
+        "tail": "E8"
+      },
+      {
+        "id": "R10",
+        "type": "applied_in",
+        "head": "E3",
+        "tail": "E12"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "abstract": "To reuse organic acids in wastewater, efficient acetone-butanol-ethanol (ABE) fermentation was constructed using mixed acetic acid and lactic acid. The mixed acids were co-consumed with glucose, producing higher butanol concentration (6.96 g/L) and butanol yield (0.494 C-mol/C-mol) than using each single acid (6.22 g/L and 0.432 C-mol/C-mol). This result was verified by C-13 tracer experiment that addition of lactic acid improved carbon distribution to butanol instead of acetone, while acetic acid was readily consumed than lactic acid at initial fermentation stage. Subsequently, pH-stat fed batch fermentation at low pH of 5.5 further improved acid consumptions (6.34 g/L acetic acid and 9.06 g/L lactic acid) and solvent productions (12.4 g/L butanol and 6.50 g/L acetone). Finally, ABE fermentation using wastewater of lactic acid fermentation was performed without inhibition. Thus, efficient ABE fermentation can be implemented using mixed acetic acid and lactic acid, which is superior to using single acid.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 27,
+    "abstract": "Background The global market for lactic acid is witnessing growth on the back of increasing applications of lactic acid for manufacturing polylactic acid. Indeed, the lactic acid market is expected to reach 9.8 billion US dollars by 2025. The new concept of meta-fermentation has been proposed in recent years as an alternative to fermentation with pure cultures, due to multiple advantages such as lower susceptibility to contamination, no need for sterilization of culture media or lower raw material costs. However, there are still challenges to overcome to increase the conversion efficiency, decrease formation of by-products and facilitate fermentation control. In this context, the purpose of the study was to develop a robust meta-fermentation process to efficiently produce lactic acid from the OFMSW, stable at pre-industrial scale (1500 L). To maximize lactic acid production, operating conditions (pH, HRT) were modified, and a novel bioaugmentation strategy was tested. Results A LAB-rich inoculum was generated with LAB isolated from the digestate and grown in the laboratory with MRS medium. After feeding this inoculum to the digester (bioaugmentation), lactic acid accumulation up to 41.5 gO(2)/L was achieved under optimal operating conditions. This corresponds to more than 70% of the filtered COD measured in the digestate. The amount of lactic acid produced was higher than the volatile fatty acids under all feeding strategies applied. Conclusions The operating conditions that enhanced the production of lactic acid from mixed cultures were 55oC, 2 days HRT and pH 4.8-5.7, with pH-control once a day. The bioaugmentation strategy improved the results obtained in the prototype without applying reinoculation. Lactic acid was the main product along with other carboxylic acids. Further improvements are needed to increase purity as well as lactic acid concentration to reach economic feasibility of the whole process (digestion of OFMSW and downstream).",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 28,
+    "abstract": "Application of degradable plastics is the most critical solution to plastic pollution. As the precursor of biodegradable plastic PLA (polylactic acid), efficient production ofl-lactic acid is vital for the commercial replacement of traditional plastics.Bacillus coagulansH-2, a robust strain, was investigated for effective production ofl-lactic acid using long-term repeated fed-batch (LtRFb) fermentation. Kinetic characteristics ofl-lactic acid fermentation were analyzed by two models, showing that cell-growth coupled production gradually replaces cell-maintenance coupled production during fermentation. With the LtRFb strategy,l-lactic acid was produced at a high final concentration of 192.7 g/L, on average, and a yield of up to 93.0% during 20 batches of repeated fermentation within 487.5 h. Thus, strain H-2 can be used in the industrial production ofl-lactic acid with optimization based on kinetic modeling.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "PLA (polylactic acid)"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "l-lactic acid"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Bacillus coagulans h-2"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "long-term repeated fed-batch (LtRFb) fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Yield",
+        "text": "a yield of up to 93.0%"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "a high final concentration of 192.7 g/L"
+      },
+      {
+        "id": "E7",
+        "type": "Product Application",
+        "text": "industrial production of l-lactic acid"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "has_yield",
+        "head": "E2",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E2",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "applied_in",
+        "head": "E2",
+        "tail": "E7"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "abstract": "BACKGROUND Considering the large amounts of by-products derived from orange processing, which are generally discarded, the present study aimed to explore the feasibility of using orange peel for lactic acid production in solid state fermentation. RESULTS Different species of lactic acid bacteria were employed, singly and in co-culture, to evaluate their ability to ferment orange peel and produce lactic acid. Among the single cultures tested, Lactobacillus casei 2246 was the most efficient strain, reaching the highest concentration of lactic acid (209.65 g kg(-1)) and yield (0.88 g g(-1)). The use of Lactobacillus plantarum 285 and Lactobacillus paracasei 4186 in co-culture produced a comparable amount of lactic acid, showing a better performance than the same strains in single cultures. CONCLUSION Orange peels represent a suitable raw material for solid state fermentation employing lactic acid bacteria. Lactic acid was obtained that consumed the most of sugars available, leading to high yields. Despite all the strains tested showing the same growth ability, different peculiarities in lactic acid production were revealed, dependent on the species/strains, suggesting the relevance of strain selection. (c) 2019 Society of Chemical Industry",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Substrate",
+        "text": "orange peel"
+      },
+      {
+        "id": "E2",
+        "type": "Production Process",
+        "text": "solid state fermentation"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Lactobacillus casei 2246"
+      },
+      {
+        "id": "E4",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E5",
+        "type": "Yield",
+        "text": "209.65 g kg(-1) g/L"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "0.88 g g(-1) g/L"
+      },
+      {
+        "id": "E7",
+        "type": "Microorganism",
+        "text": "Lactobacillus plantarum 285"
+      },
+      {
+        "id": "E8",
+        "type": "Microorganism",
+        "text": "Lactobacillus paracasei 4186"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "uses_substrate",
+        "head": "E2",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E4",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "produced_by",
+        "head": "E4",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "produced_by",
+        "head": "E4",
+        "tail": "E8"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "abstract": "Lactic acid bacteria (LAB) are Gram positive bacteria frequently used in the food industry for fermentation, mainly transformation of carbohydrates into lactic acid. In addition, these bacteria also have the capacity to metabolize citrate, an organic acid commonly found in food products. Its fermentation leads to the production of 4-carbon compounds such as diacetyl, resulting in a buttery flavor desired in dairy products. Citrate metabolism is known to have several beneficial effects on LAB physiology. Nevertheless, a controversial effect of citrate has been described on the acid tolerance of the wine bacterium Oenococcus oeni. This observation raises questions about the effect of citrate on the capacity of O. oeni to conduct malolactic fermentation in highly acidic wines. This review aims to summarize the current understanding of citrate metabolism in LAB, with a focus on the wine bacterium O. oeni. Metabolism with the related enzymes is detailed, as are the involved genes organized in cit loci. The known systems of cit locus expression regulation are also described. Finally, the beneficial effects of citrate catabolism on LAB physiology are reported and the negative impact observed in O. oeni is discussed.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lactic acid bacteria (lab)"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Oenococcus oeni"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "carbohydrates"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "citrate"
+      },
+      {
+        "id": "E6",
+        "type": "Product",
+        "text": "diacetyl"
+      },
+      {
+        "id": "E7",
+        "type": "Production Process",
+        "text": "malolactic fermentation"
+      },
+      {
+        "id": "E8",
+        "type": "Product Application",
+        "text": "dairy products"
+      },
+      {
+        "id": "E9",
+        "type": "Product Application",
+        "text": "food industry"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E7",
+        "tail": "E5"
+      },
+      {
+        "id": "R4",
+        "type": "derived_from",
+        "head": "E3",
+        "tail": "E4"
+      },
+      {
+        "id": "R5",
+        "type": "produced_by",
+        "head": "E6",
+        "tail": "E1"
+      },
+      {
+        "id": "R6",
+        "type": "applied_in",
+        "head": "E3",
+        "tail": "E9"
+      },
+      {
+        "id": "R7",
+        "type": "applied_in",
+        "head": "E6",
+        "tail": "E8"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "abstract": "This study aims to examine changes in lactic acid bacteria and bioactive compounds during bekasam fermentation. A total of 3 storage conditions of fermentation were used namely jar container, vacuum and non-vacuum plastic, where each sample was fermented for 7, 11, and 15 days. Data were analyzed by describing each parameter namely total lactic acid bacteria, amino acid, free fatty acids, and lovastatin. The results showed that the prolonged fermentation time in the different storage conditions produced total lactic acid bacteria of 6.49-6.72 log cfu/ml, bioactive compounds such as amino acid, free fatty acid 0.797-3.386%, as well as fatty acid and lovastatin 53.4874.99 ppm.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lactic acid bacteria"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "bioactive compounds"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "amino acid"
+      },
+      {
+        "id": "E4",
+        "type": "Product",
+        "text": "free fatty acids"
+      },
+      {
+        "id": "E5",
+        "type": "Product",
+        "text": "lovastatin"
+      },
+      {
+        "id": "E6",
+        "type": "Production Process",
+        "text": "bekasam fermentation"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "jar container"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "vacuum plastic"
+      },
+      {
+        "id": "E9",
+        "type": "Production Conditions",
+        "text": "non-vacuum plastic"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "7 days"
+      },
+      {
+        "id": "E11",
+        "type": "Production Conditions",
+        "text": "11 days"
+      },
+      {
+        "id": "E12",
+        "type": "Production Conditions",
+        "text": "15 days"
+      },
+      {
+        "id": "E13",
+        "type": "Yield",
+        "text": "6.49-6.72 log cfu/ml g/L"
+      },
+      {
+        "id": "E14",
+        "type": "Yield",
+        "text": "0.797-3.386%"
+      },
+      {
+        "id": "E15",
+        "type": "Yield",
+        "text": "53.4874.99 ppm g/L"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E1"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E4",
+        "tail": "E1"
+      },
+      {
+        "id": "R4",
+        "type": "produced_by",
+        "head": "E5",
+        "tail": "E1"
+      },
+      {
+        "id": "R5",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E9"
+      },
+      {
+        "id": "R8",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E10"
+      },
+      {
+        "id": "R9",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E11"
+      },
+      {
+        "id": "R10",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E12"
+      },
+      {
+        "id": "R12",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E14"
+      },
+      {
+        "id": "R13",
+        "type": "has_yield",
+        "head": "E5",
+        "tail": "E15"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "abstract": "Lactic acid has become one of the most important chemical substances used in various sectors. Its global market demand has significantly increased in recent years, with a CAGR of 18.7% from 2019 to 2025. Fermentation has been considered the preferred method for producing high-purity lactic acid in the industry over chemical synthesis. However, the recovery and separation of lactic acid from microbial fermentation media are relatively complicated and expensive, especially in the process relating to second-generation (2G) lactic acid recovery. This article reviews the development and progress related to lactic acid separation and recovery from fermentation broth. Various aspects are discussed thoroughly, such as the mechanism of lactic acid production through fermentation, the crucial factors that influence the fermentation process, and the separation and recovery process of conventional and advanced lactic acid separation methods. This reviews highlight is the recovery of lactic acid by adsorption technique using ion-exchange resins with a brief focus on the potential of in-site separation strategies alongside the important factors that influenced the lactic acid recovery process by ion exchange. Apart from that, other lactic acid separation techniques, such as chemical neutralization, liquid-liquid extraction, membrane separation, and distillation, are also thoroughly reviewed.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Production Process",
+        "text": "fermentation"
+      },
+      {
+        "id": "E3",
+        "type": "Production Process",
+        "text": "chemical synthesis"
+      },
+      {
+        "id": "E4",
+        "type": "Product Application",
+        "text": "various sectors"
+      },
+      {
+        "id": "E5",
+        "type": "Product",
+        "text": "high-purity lactic acid"
+      },
+      {
+        "id": "E6",
+        "type": "Production Conditions",
+        "text": "second-generation (2g) lactic acid recovery"
+      },
+      {
+        "id": "E7",
+        "type": "Production Process",
+        "text": "lactic acid separation"
+      },
+      {
+        "id": "E8",
+        "type": "Production Process",
+        "text": "recovery from fermentation broth"
+      },
+      {
+        "id": "E9",
+        "type": "Production Process",
+        "text": "adsorption technique using ion-exchange resins"
+      },
+      {
+        "id": "E10",
+        "type": "Production Process",
+        "text": "in-site separation strategies"
+      },
+      {
+        "id": "E11",
+        "type": "Production Process",
+        "text": "lactic acid recovery process by ion exchange"
+      },
+      {
+        "id": "E12",
+        "type": "Production Process",
+        "text": "chemical neutralization"
+      },
+      {
+        "id": "E13",
+        "type": "Production Process",
+        "text": "liquid-liquid extraction"
+      },
+      {
+        "id": "E14",
+        "type": "Production Process",
+        "text": "membrane separation"
+      },
+      {
+        "id": "E15",
+        "type": "Production Process",
+        "text": "distillation"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R3",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "performed_under",
+        "head": "E8",
+        "tail": "E6"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "abstract": "The feasibility of co-fermentation of food waste and spent mushroom substance for lactic acid with Aspergillus niger cellulase replacing commercial cellulase was explored. In this study, Enterococcus mundtii was used in this study because it could utilize hexose and pentose. When the ratio of food waste and spent mushroom substance was 1:2, lactic acid concentration was 39.22 g/L, 39.28% higher than the weighted average of experimental lactic acid concentrations, indicating that the co-fermentation had positive synergistic effects. Results showed 92.62% of sugars of pretreated spent mushroom substance was released by Aspergillus niger cellulase. Moreover, when Aspergillus niger cellulase was added into the lactic acid fermentation system at 24 h, lactic acid concentration reached 48.72 g/L, which was 22.97% higher than that of the control group with commercial cellulase, because of the disappearance of Veillonella and Saccharomycetales with the Aspergillus niger cellulase addition, thus making more substrates converted into lactic acid.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Aspergillus niger"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Enterococcus mundtii"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Veillonella"
+      },
+      {
+        "id": "E4",
+        "type": "Microorganism",
+        "text": "Saccharomycetales"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "food waste"
+      },
+      {
+        "id": "E6",
+        "type": "Substrate",
+        "text": "spent mushroom substance"
+      },
+      {
+        "id": "E7",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "39.22 g/L"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "48.72 g/L"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "39.28% higher"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "22.97% higher"
+      },
+      {
+        "id": "E12",
+        "type": "Yield",
+        "text": "92.62%"
+      },
+      {
+        "id": "E13",
+        "type": "Production Process",
+        "text": "co-fermentation of food waste and spent mushroom substance"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E7",
+        "tail": "E2"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E13",
+        "tail": "E5"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E13",
+        "tail": "E6"
+      },
+      {
+        "id": "R4",
+        "type": "derived_from",
+        "head": "E7",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E7",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E7",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E7",
+        "tail": "E9"
+      },
+      {
+        "id": "R8",
+        "type": "has_yield",
+        "head": "E7",
+        "tail": "E10"
+      },
+      {
+        "id": "R9",
+        "type": "has_yield",
+        "head": "E7",
+        "tail": "E11"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "abstract": "The present study aimed to assess the palatability of sausages undergoing low-temperature fermentation and drying process. Lactobacillus sakei D-1001 or Lactobacillus salivarius A001 were used as starter cultures for fermentation, and the following properties of the sausages were investigated: colony-forming units of lactic acid bacteria; concentrations of lactic acid, protein, peptides, and free amino acids; distribution of protein; composition of free amino acids; and physical properties and taste. Alterations in the composition of proteins, peptides, and free amino acids as well as in various physical properties were caused by fermentation by lactic acid bacteria. A sensory test indicated that the palatability of the fermented sausages was greater than that of the non-fermented sausages, particularly in terms of hardness and juiciness. This was considered to be due to protein degeneration and changes in the physical properties of the sausages as a result of fermentation by lactic acid bacteria. However, the taste of the fermented sausages was sourer than that of the non-fermented sausages, and therefore, inferior. Our study revealed that the palatability of the sausages in terms of hardness and juiciness were increased by low-temperature fermentation by lactic acid bacteria and the drying process.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 35,
+    "abstract": "It is a promising method to recover lactic acid from food waste (FW) fermentation, but the bottleneck problem is the low yield when using mixed inoculation. In this study, laboratorial biogas slurry (LBS) and industrial biogas slurry (IBS) were used as the additive in semi-continuous FW fermentation, aiming to promote the production of lactic acid. According to the research results, the addition of LBS or IBS promoted the production of lactic acid significantly from FW, especially carbohydrate, because it increased the pH values, maintained low OPR levels, and increased microbial number and diversity in the fermentation systems. IBS performed better than LBS because of higher pH, more diverse microbial community and more functional microorganisms. The best ratio of IBS to feedstock was 0.2, and the lactic acid yield reached 0.42 g/gVSadded. An excessively high dose would alter the fermentation pathways, reduce the ratio of lactic acid.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "food waste (FW)"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Laboratorial biogas slurry (lbs)"
+      },
+      {
+        "id": "E4",
+        "type": "Microorganism",
+        "text": "Industrial biogas slurry (ibs)"
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "semi-continuous FW fermentation"
+      },
+      {
+        "id": "E6",
+        "type": "Production Conditions",
+        "text": "ph values"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "low opr levels"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "microbial number and diversity"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "0.42 g/gVSadded"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "excessively high dose"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E9"
+      },
+      {
+        "id": "R5",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E7"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E8"
+      },
+      {
+        "id": "R8",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E10"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "abstract": "Biotransformation of organic wastes into value-added products is gaining interest owing to waste management issues, exhaustion of fossil fuels and the demand for biodegradable plastics. Lactic acid is widely used for polymers, foods, beverages, medicines, cosmetics and clothing. However, the major obstacle in large-scale fermentation of lactic acid is achieving enhanced yield, productivity and optical purity with cheap resources. Therefore, we review methods and recovery techniques for production of microbial lactic acid using cheap fermentative substrates. New strategies allow to alleviate limitations associated with substrate inhibition, product inhibition, undesirable by-products, sensitivity to toxic compounds, inefficient utilization of mixed sugars and overuse of neutralizing agents. Efficient utilization of mixed sugars can be achieved with simultaneous saccharification and fermentation using mixed cultures, isolating carbon catabolic repression-negative strains and altering the metabolic pathway. Lactic acid productivity can be improved by co-culture, maintaining high cell density and periodically removing end-products accumulated in the fermentation medium. Inhibition by toxic compounds can be eliminated by using engineered feedstock which releases less inhibitors, by using inhibitor-tolerant microbes and by development of genetically engineered strains. Fed-batch fermentation was found to be better than other operation modes due to less substrate inhibition.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "Lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product Application",
+        "text": "polymers"
+      },
+      {
+        "id": "E3",
+        "type": "Product Application",
+        "text": "foods"
+      },
+      {
+        "id": "E4",
+        "type": "Product Application",
+        "text": "beverages"
+      },
+      {
+        "id": "E5",
+        "type": "Product Application",
+        "text": "medicines"
+      },
+      {
+        "id": "E6",
+        "type": "Product Application",
+        "text": "cosmetics"
+      },
+      {
+        "id": "E7",
+        "type": "Product Application",
+        "text": "clothing"
+      },
+      {
+        "id": "E8",
+        "type": "Production Process",
+        "text": "fed-batch fermentation"
+      },
+      {
+        "id": "E9",
+        "type": "Substrate",
+        "text": "organic wastes"
+      },
+      {
+        "id": "E10",
+        "type": "Substrate",
+        "text": "mixed sugars"
+      },
+      {
+        "id": "E11",
+        "type": "Microorganism",
+        "text": "Microbial"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R2",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R7",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E11"
+      },
+      {
+        "id": "R8",
+        "type": "uses_substrate",
+        "head": "E8",
+        "tail": "E9"
+      },
+      {
+        "id": "R9",
+        "type": "uses_substrate",
+        "head": "E8",
+        "tail": "E10"
+      },
+      {
+        "id": "R10",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E9"
+      },
+      {
+        "id": "R11",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E10"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "abstract": "Vitamins are important nutrients for many fermentations, but they are generally costly. Agricultural lignocellulose biomass contains considerable amounts of vitamin B compounds, but these water-soluble vitamins are easily lost into wastewater discharge during pretreatment or detoxification of lignocellulose in biorefinery processes. Here, we showed that the dry acid pretreatment and biodetoxification process allowed the preservation of significant amounts of vitamin B, which promoted L-lactic acid fermentation efficiency significantly. Supplementation with specific vitamin B compounds, VB3 and VB5, into corn stover hydrolysate led to further increases of cellulosic L-lactic acid yield and fermentation rates. This study provided a new solution for the enhancement of biorefinery fermentation efficiency by using vitamin B compounds in lignocellulose biomass.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 38,
+    "abstract": "In this study, cassava bagasse, a by-product contains starch and lignocellulosic fibers, was used to lactic acid production based on simultaneous saccharification and co-fermentation. During the process, starch and cellulosic fractions in cassava bagasse were co-saccharified by cocktail enzymes. Fermentation results indicated that the mixed culture of Lactobacillus rhamnosus and Bacillus coagulans significantly enhanced the lactic acid concentration and productivity when compared with the processes based on mono-culturing using the above strains. A highest lactic acid concentration and productivity of 112.5 g L-1 and 2.74 g L-1 h(-1) were achieved under the optimized conditions. Besides, lactic acid yield of 0.88 g/g (of starch + cellulose + hemicellulose) was also obtained, which means the starch and lignocellulosic sugars were utilized simultaneously without pretreatment. The process presented in this work significantly improves the lactic acid production from cassava bagasse, which showed promising in economical waste disposal.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Substrate",
+        "text": "cassava bagasse"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Lactobacillus rhamnosus"
+      },
+      {
+        "id": "E4",
+        "type": "Microorganism",
+        "text": "Bacillus coagulans"
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "simultaneous saccharification and co-fermentation"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "0.88 g/g (of starch + cellulose + hemicellulose)"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "112.5 g L-1 g/L"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "2.74 g L-1 h(-1) g/L"
+      },
+      {
+        "id": "E9",
+        "type": "Product Application",
+        "text": "economical waste disposal"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "derived_from",
+        "head": "E2",
+        "tail": "E1"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E2",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E2",
+        "tail": "E7"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E2",
+        "tail": "E8"
+      },
+      {
+        "id": "R8",
+        "type": "applied_in",
+        "head": "E2",
+        "tail": "E9"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "abstract": "Lactic acid has received considerable attention for its various applications. Although lactic acid is usually produced by batch fermentation using free microbes, repeated-batch fermentation using immobilized cells could offer several advantages over this method. In the present study, a novel bacteria immobilization technique using a renewable poly-L-lactic acid (PLLA) microtube array membrane (MTAM) was thoroughly evaluated in terms of its suitability for lactic acid fermentation. A bacteria encapsulation efficiency of 85-90% was obtained using a siphon approach, and bacteria in MTAMs with greater porosity showed greater lactic acid productivity. MTAM-immobilized Lactobacillus acidophilus were evaluated in eight cycles of repeated-batch lactic acid fermentation of commercial medium MRS (4% glucose) and red seaweed Gracilaria hydrolysate. The MTAM exhibited physical stability during lactic acid fermentation and improved glucose consumption and lactic acid production were achieved by immobilized cells. The immobilized bacteria showed a maximum C-LA of 37.39 g/L, r P-LA of 0.79 g/L.h, and Y-L/S of 0.94 g/g in MRS fermentation, and a maximum C-LA of 27.76 g/L, r P-LA of 0.58 g/L.h, and Y-L/S of 0.92 g/g in seaweed hydrolysate fermentation. Our data indicate that PLLA-MTAM is a novel, promising immobilization technology for lactic acid fermentation.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Free microbes"
+      },
+      {
+        "id": "E3",
+        "type": "Production Process",
+        "text": "batch fermentation"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "repeated-batch fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Product",
+        "text": "poly-L-lactic acid (PLLA)"
+      },
+      {
+        "id": "E6",
+        "type": "Microorganism",
+        "text": "Lactobacillus acidophilus"
+      },
+      {
+        "id": "E7",
+        "type": "Substrate",
+        "text": "commercial medium MRS (4% glucose)"
+      },
+      {
+        "id": "E8",
+        "type": "Substrate",
+        "text": "red seaweed Gracilaria hydrolysate"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "85-90%"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "37.39 g/L"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "0.79 g/L.h"
+      },
+      {
+        "id": "E12",
+        "type": "Yield",
+        "text": "0.94 g/g"
+      },
+      {
+        "id": "E13",
+        "type": "Yield",
+        "text": "27.76 g/L"
+      },
+      {
+        "id": "E14",
+        "type": "Yield",
+        "text": "0.58 g/L.h"
+      },
+      {
+        "id": "E15",
+        "type": "Yield",
+        "text": "0.92 g/g"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E3",
+        "tail": "E7"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E7"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E8"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E9"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E10"
+      },
+      {
+        "id": "R8",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E11"
+      },
+      {
+        "id": "R9",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E12"
+      },
+      {
+        "id": "R10",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E13"
+      },
+      {
+        "id": "R11",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E14"
+      },
+      {
+        "id": "R12",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E15"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "abstract": "Demand for lactic acid has increased considerably because of its wide application, especially as monomer feedstock for the production of biodegradable and biocompatible poly(lactic acid) materials. Therefore, improvement in fermentative production of optically pure lactic acid has attracted considerable attention. However, the high costs of the process and of raw materials are two serious obstacles to effective lactic acid production. Investigation of biorefinery-based lactic acid fermentation using residual biomass from agriculture and agro-industries has intensified because of environmental and economic factors. This chapter reviews recent advances, prospects, and limitations of lactic acid production from cellulosic biomass by lactic acid bacteria. The main obstacles to production are discussed and appropriate strategies are suggested for improving biomass hydrolysis and the efficiency of lactic acid fermentation. This chapter also introduces a cost-effective and environmentally friendly fermentation that utilizes designed biomass. Separation and purification techniques for obtaining purified lactic acid monomers are also summarized.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "poly(lactic acid) materials"
+      },
+      {
+        "id": "E3",
+        "type": "Product Application",
+        "text": "monomer feedstock for the production of biodegradable and biocompatible poly(lactic acid) materials"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "fermentative production"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "residual biomass from agriculture and agro-industries"
+      },
+      {
+        "id": "E6",
+        "type": "Substrate",
+        "text": "cellulosic biomass"
+      },
+      {
+        "id": "E7",
+        "type": "Microorganism",
+        "text": "Lactic acid bacteria"
+      },
+      {
+        "id": "E8",
+        "type": "Product Application",
+        "text": "cost-effective and environmentally friendly fermentation"
+      },
+      {
+        "id": "E9",
+        "type": "Production Conditions",
+        "text": "designed biomass"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E5"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E6"
+      },
+      {
+        "id": "R4",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E5"
+      },
+      {
+        "id": "R5",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E3"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "abstract": "The yeast Lachancea thermotolerans can produce lactic acid during alcoholic fermentation (AF) and thereby acidify wines with insufficient acidity. However, little is known about the impact of L. thermotolerans on Oenococcus oeni, the primary lactic acid bacterium used in malolactic fermentation (MLF). This study explored the impact of sequential cultures of L. thermotolerans and Saccharomyces cerevisiae on MLF performance in white and red wines. Four L. thermotolerans strains were tested in Sauvignon blanc with sequential S. cerevisiae inoculation, compared to an S. cerevisiae control and the initially un-inoculated treatments. The L. thermotolerans wines showed large differences in acidification, and progression of MLF depended on lactic acid production, even at controlled pH. The highest and lowest lactic acid producing strains were tested further in Merlot fermentations with both co-inoculated and sequentially inoculated O. oeni. The low lactic acid producing strain enabled successful MLF, even when this failed in the S. cerevisiae treatment, with dramatically quicker malic acid depletion in O. oeni co-inoculation than in sequential inoculation. In contrast, a high lactic acid producing strain inhibited MLF irrespective of the O. oeni inoculation strategy. In a follow-up experiment, increasing concentrations of exogenously added lactic acid slowed MLF and reduced O. oeni growth across different matrices, with 6 g/L of lactic acid completely inhibiting MLF. The results confirm the inhibitory effect of lactic acid on O. oeni while highlighting the potential of some L. thermotolerans strains to promote MLF and the others to inhibit it.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Microorganism",
+        "text": "Lachancea thermotolerans"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Oenococcus oeni"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Saccharomyces cerevisiae"
+      },
+      {
+        "id": "E4",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E5",
+        "type": "Product",
+        "text": "malic acid"
+      },
+      {
+        "id": "E6",
+        "type": "Production Process",
+        "text": "alcoholic fermentation (AF)"
+      },
+      {
+        "id": "E7",
+        "type": "Production Process",
+        "text": "malolactic fermentation (MLF)"
+      },
+      {
+        "id": "E8",
+        "type": "Substrate",
+        "text": "wines"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "6 g/L"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "controlled ph"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E4",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E6",
+        "tail": "E8"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E7",
+        "tail": "E8"
+      },
+      {
+        "id": "R4",
+        "type": "derived_from",
+        "head": "E4",
+        "tail": "E8"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E9"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E6",
+        "tail": "E10"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E7",
+        "tail": "E10"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "abstract": "Biodegradable polylactic acid material is manufactured from lactic acid, mainly produced by microbial fermentation. The high production cost of lactic acid still remains the major limitation for its application, indicating that the cost of carbon sources for the production of lactic acid has to be minimized. In addition, a lack of source availability of food crop and lignocellulosic biomass has encouraged researchers and industries to explore new feedstocks for microbial lactic acid fermentation. Seaweeds have attracted considerable attention as a carbon source for microbial fermentation owing to their non-terrestrial origin, fast growth, and photoautotrophic nature. The proximate compositions study of red, brown, and green seaweeds indicated that Gracilaria sp. has the highest carbohydrate content. The conditions were optimized for the saccharification of the seaweeds, and the results indicated that Gracilaria sp. yielded the highest reducing sugar content. Optimal lactic acid fermentation parameters, such as cell inoculum, agitation, and temperature, were determined to be 6% (v/v), 0 rpm, and 30 degrees C, respectively. Gracilaria sp. hydrolysates fermented by lactic acid bacteria at optimal conditions yielded a final lactic acid concentration of 19.32 g/L.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "polylactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Lactic acid bacteria"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "Gracilaria sp."
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "microbial fermentation"
+      },
+      {
+        "id": "E6",
+        "type": "Production Conditions",
+        "text": "cell inoculum 6% (v/v)"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "agitation 0 rpm"
+      },
+      {
+        "id": "E8",
+        "type": "Production Conditions",
+        "text": "temperature 30°C degrees c"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "19.32 g/L"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E2",
+        "tail": "E3"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E4"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E2",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E2",
+        "tail": "E9"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E6"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E7"
+      },
+      {
+        "id": "R8",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E8"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "abstract": "Lactic acid and its derivatives are widely used in pharmaceutical, leather, textile and food industries. However, until now there have been few systematic reports on fed-batch fermentation for efficient production and high concentration of l-lactic acid by lactic acid bacteria. This study describes the obtainment of L (+) lactic acid from sucrose using the Lactobacillus casei Ke11 strain through different feeding strategies using an accessible pH neutralizer such as CaCO3. The exponential feeding strategy can increase lactic acid production and productivity (175.84 g/L and 3.74 g/L/h, respectively) with a 95% yield, avoiding inhibition by high initial substrate concentration and, combined with the selected agent controller, avoids the cellular stress that could be caused by the high osmotic pressure of the culture media. The purification of the acid using charcoal and celite, followed by the use of a cation exchange column proved to be highly efficient, allowing a high yield of lactic acid, high removal of sugars and proteins. The described process shows great potential for the production of lactic acid, as well as the simple, efficient and low-cost purification method. This way, this work is useful to the large-scale fermentation of L. casei Ke11 for production of l-lactic acid.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "L (+) lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Lactobacillus casei ke11 strain"
+      },
+      {
+        "id": "E3",
+        "type": "Substrate",
+        "text": "sucrose"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "fed-batch fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Production Conditions",
+        "text": "using an accessible ph neutralizer such as cacopH 3"
+      },
+      {
+        "id": "E6",
+        "type": "Yield",
+        "text": "175.84 g/L"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "3.74 g/L/h"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "95% yield"
+      },
+      {
+        "id": "E9",
+        "type": "Product Application",
+        "text": "purification of the acid using charcoal and celite, followed by the use of a cation exchange column"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "high yield of lactic acid"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "high removal of sugars and proteins"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E3"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "has_yield",
+        "head": "E1",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E5"
+      },
+      {
+        "id": "R8",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E9"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "abstract": "Rice straw can be used as carbon sources for lactic acid fermentation. However, only a small amount of lactic acid is produced even though Rhizopus oryzae can consume glucose in rice straw-derived hydrolysates. This study correlated the inhibitory effect of rice straw with rice straw-derived dissolved organic matter (DOM). Lactic acid fermentations with and without DOM were conducted to investigate the effect of DOM on lactic acid fermentation by R. oryzae. Fermentation using control medium with DOM showed a similar trend to fermentation with rice straw-derived hydrolysates, showing that DOM contained the major inhibitor of rice straw. DOM assay indicated that it mainly consisted of polyphenols and polysaccharides. The addition of polyphenols and polysaccharides derived from rice straw confirmed that lactic acid fermentation was promoted by polysaccharides and significantly inhibited by polyphenols. The removal of polyphenols also improved lactic acid production. However, the loss of polysaccharides during the removal of polyphenols resulted in low glucose consumption. This study is the first to investigate the effects of rice straw-derived DOM on lactic acid fermentation by R. oryzae. The results may provide a theoretical basis for identifying inhibitors and promoters associated with lactic acid fermentation and for establishing suitable pretreatment methods. (C) 2018, The Society for Biotechnology, japan. All rights reserved.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": 45,
+    "abstract": "BACKGROUND Lactic acid (LA) is used in various industries and is produced mainly through lactic acid fermentation (LAF). The high cost of glucose, a common substrate, is a major challenge for LA production. Alternatives like fructans from agave are being explored for this purpose, including the production of probiotic beverages using the sap of agave leaves wasted in the field. This study aims to compare the kinetics of LA fermentation using agave fructans and glucose to identify the kinetic factors to be optimize for future use of this process. RESULTS The study found that direct fructan fermentation by Lactobacillus bulgaricus delbrueckii (LDF) and Lactobacillus casei (LCF) achieved approximately half the productivity (P = 0.50, 0.59 gL-1/h) as compared to glucose fermentation with the same strains (P = 0.92, 1.33 gL-1/h) apparently because of the delay of fructan hydrolysis. The number of Colony Forming Units (CFU) increased following a logistic function, with a rapid decay observed for pH < 4, following first-order kinetics. Despite the decay, CFU levels remained above 1E7 CFU/mL. This finding could be useful to produce probiotic beverages using agave leaves as a fermentation broth. CONCLUSION The LAB strains, Lacticaseibacillus casei NRRL B-441 (LC) and Lactobacillus delbrueckii bulgaricus NRRL B-763 (LD), efficiently utilize commercial agave fructans as the primary carbon source, converting them into LA without prior hydrolysis. Fermentation productivity using fructans was approximately half of that obtained with glucose. This supports using agave fructans and sap for innovative lactic acid fermentations, including probiotic beverages. (c) 2025 Society of Chemical Industry (SCI).",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "Lactic acid (LA)"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "glucose"
+      },
+      {
+        "id": "E3",
+        "type": "Substrate",
+        "text": "fructans from agave"
+      },
+      {
+        "id": "E4",
+        "type": "Substrate",
+        "text": "agave fructans"
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "lactic acid fermentation (LAF)"
+      },
+      {
+        "id": "E6",
+        "type": "Microorganism",
+        "text": "Lactobacillus bulgaricus delbrueckii (ldf)"
+      },
+      {
+        "id": "E7",
+        "type": "Microorganism",
+        "text": "Lactobacillus casei (lcf)"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "0.50 gL-1/h g/L"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "0.59 gL-1/h g/L"
+      },
+      {
+        "id": "E10",
+        "type": "Yield",
+        "text": "0.92 gL-1/h g/L"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "1.33 gL-1/h g/L"
+      },
+      {
+        "id": "E12",
+        "type": "Production Conditions",
+        "text": "ph < pH 4"
+      },
+      {
+        "id": "E13",
+        "type": "Product Application",
+        "text": "probiotic beverages"
+      },
+      {
+        "id": "E14",
+        "type": "Microorganism",
+        "text": "Lacticaseibacillus casei nrrl b-441 (lc)"
+      },
+      {
+        "id": "E15",
+        "type": "Microorganism",
+        "text": "Lactobacillus delbrueckii bulgaricus nrrl b-763 (ld)"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E6"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E7"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E14"
+      },
+      {
+        "id": "R4",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E15"
+      },
+      {
+        "id": "R5",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E2"
+      },
+      {
+        "id": "R6",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E4"
+      },
+      {
+        "id": "R7",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R8",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R9",
+        "type": "has_yield",
+        "head": "E5",
+        "tail": "E8"
+      },
+      {
+        "id": "R10",
+        "type": "has_yield",
+        "head": "E5",
+        "tail": "E9"
+      },
+      {
+        "id": "R11",
+        "type": "has_yield",
+        "head": "E5",
+        "tail": "E10"
+      },
+      {
+        "id": "R12",
+        "type": "has_yield",
+        "head": "E5",
+        "tail": "E11"
+      },
+      {
+        "id": "R13",
+        "type": "applied_in",
+        "head": "E1",
+        "tail": "E13"
+      },
+      {
+        "id": "R14",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E12"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "abstract": "Food waste and municipal sludge were used as the substrates for the biosynthesis of lactic acid in a batch fermentor. The probiotic bacterial strainLactobacillus rhamnosusAW3 isolated from date processing waste was used to produce lactic acid in a batch fermentor. Co-fermentation enhanced the biosynthesis of lactic acid and decreased substrate inhibition more than mono-substrate fermentation. A maximum yield of 28.4 +/- 0.87 g/L of lactic acid was obtained through co-fermentation of food waste and municipal sludge at an optimized ratio of 2:0.5. Lactic acid production was improved by the supplementation of fructose, peptone, and sodium dihydrogen phosphate at pH 5.5 after 48 h fermentation. This production was approximately three-fold higher than that during mono-fermentation of food waste. The tested bacterial strains were obtained from the Microbial Type Culture Collection (MTCC). Lactic acid showed potent antimicrobial activity against pathogenic organisms, such asBacillus subtilisMTCC 5981 (14 mm),Staphylococcus aureusMTCC 737 (20 mm),Pseudomonas aeruginosaMTCC 424 (24 mm),Enterobacter aerogenesMTCC111 (19 mm),Escherichia coliMTCC 443 (18 mm),Penicillium chrysogenumMTCC 5108 (19 mm), andAspergillus nigerMTCC 282 (19 mm). The antimicrobial properties of lactic acid have significant potential to inhibit the growth of pathogenic bacteria and fungi and improve probiotic properties. The lactic acid extracted fromL. rhamnosusAW3 decreased the pH value of soil (p< 0.01) and increased the availability of soil phosphorus (p< 0.01). These findings demonstrate the bioconversion of food waste and municipal sludge into lactic acid, and the recycling of food wastes in urban areas to enhance soil nutrients.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Substrate",
+        "text": "food waste"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "municipal sludge"
+      },
+      {
+        "id": "E3",
+        "type": "Microorganism",
+        "text": "Lactobacillus rhamnosus aw3"
+      },
+      {
+        "id": "E4",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "batch fermentation"
+      },
+      {
+        "id": "E6",
+        "type": "Production Conditions",
+        "text": "ph 5.5"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "28.4 +/- 0.87 g/L"
+      },
+      {
+        "id": "E8",
+        "type": "Substrate",
+        "text": "fructose"
+      },
+      {
+        "id": "E9",
+        "type": "Substrate",
+        "text": "peptone"
+      },
+      {
+        "id": "E10",
+        "type": "Substrate",
+        "text": "sodium dihydrogen phosphate"
+      },
+      {
+        "id": "E11",
+        "type": "Product Application",
+        "text": "antimicrobial activity against pathogenic organisms"
+      },
+      {
+        "id": "E12",
+        "type": "Microorganism",
+        "text": "Bacillus subtilis mtcc 5981"
+      },
+      {
+        "id": "E13",
+        "type": "Microorganism",
+        "text": "Staphylococcus aureus mtcc 737"
+      },
+      {
+        "id": "E14",
+        "type": "Microorganism",
+        "text": "Pseudomonas aeruginosa mtcc 424"
+      },
+      {
+        "id": "E15",
+        "type": "Microorganism",
+        "text": "Enterobacter aerogenes mtcc 111"
+      },
+      {
+        "id": "E16",
+        "type": "Microorganism",
+        "text": "Escherichia coli mtcc 443"
+      },
+      {
+        "id": "E17",
+        "type": "Microorganism",
+        "text": "Penicillium chrysogenum mtcc 5108"
+      },
+      {
+        "id": "E18",
+        "type": "Microorganism",
+        "text": "Aspergillus niger mtcc 282"
+      },
+      {
+        "id": "E19",
+        "type": "Product Application",
+        "text": "enhance soil nutrients"
+      },
+      {
+        "id": "E20",
+        "type": "Production Conditions",
+        "text": "48 h fermentation"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "produced_by",
+        "head": "E4",
+        "tail": "E3"
+      },
+      {
+        "id": "R4",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E6"
+      },
+      {
+        "id": "R5",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E7"
+      },
+      {
+        "id": "R6",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E9"
+      },
+      {
+        "id": "R8",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E10"
+      },
+      {
+        "id": "R9",
+        "type": "applied_in",
+        "head": "E4",
+        "tail": "E11"
+      },
+      {
+        "id": "R10",
+        "type": "applied_in",
+        "head": "E4",
+        "tail": "E19"
+      },
+      {
+        "id": "R11",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E20"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "abstract": "Lactic acid is often produced from lignocellulosic materials through various steps, including pretreatment, hydrolysis, and fermentation. Therefore, this study aims to evaluate the conversion of lactic acid from rice straw using simultaneous and separate hydrolysis and fermentation. The process was initiated with and without pretreatment using Ca(OH)(2) at 85 degrees C for 16 hours, followed by hydrolysis using Trichoderma reesei PK1J2 and fermentation with Rhizopus oryzae AT3. Hydrolysis and fermentation were performed simultaneously and separately. The results showed that pretreatment could reduce lignin content, but this process was not needed because Trichoderma reesei PK1J2 degraded lignin during hydrolysis. In addition, fermentation conditions in this study could not support the production of lactic acid by Rhizopus oryzaeAT3. Based on biomass growth during the treatment, simultaneous hydrolysis and fermentation (108 mg/g dry substrate) was better compared to separate and fermentation",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Substrate",
+        "text": "lignocellulosic materials"
+      },
+      {
+        "id": "E3",
+        "type": "Substrate",
+        "text": "rice straw"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "simultaneous and separate hydrolysis and fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Production Process",
+        "text": "pretreatment"
+      },
+      {
+        "id": "E6",
+        "type": "Production Process",
+        "text": "hydrolysis"
+      },
+      {
+        "id": "E7",
+        "type": "Production Process",
+        "text": "fermentation"
+      },
+      {
+        "id": "E8",
+        "type": "Microorganism",
+        "text": "Trichoderma reesei pk1j2"
+      },
+      {
+        "id": "E9",
+        "type": "Microorganism",
+        "text": "Rhizopus oryzae at3"
+      },
+      {
+        "id": "E10",
+        "type": "Production Conditions",
+        "text": "ca(oh)(2) at 85 degrees c for 16 hours"
+      },
+      {
+        "id": "E11",
+        "type": "Yield",
+        "text": "108 mg/g dry substrate"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "derived_from",
+        "head": "E1",
+        "tail": "E2"
+      },
+      {
+        "id": "R2",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E3"
+      },
+      {
+        "id": "R3",
+        "type": "uses_substrate",
+        "head": "E6",
+        "tail": "E3"
+      },
+      {
+        "id": "R4",
+        "type": "uses_substrate",
+        "head": "E7",
+        "tail": "E3"
+      },
+      {
+        "id": "R5",
+        "type": "uses_substrate",
+        "head": "E5",
+        "tail": "E3"
+      },
+      {
+        "id": "R6",
+        "type": "performed_under",
+        "head": "E5",
+        "tail": "E10"
+      },
+      {
+        "id": "R7",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E9"
+      },
+      {
+        "id": "R8",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E11"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "abstract": "Chain elongation (CE) with lactic acid as electron donor is an important way for the biosynthesis of hexanoic acid, and pH is crucial for the carbon flow direction in the CE process. In this study, a high concentration of lactic acid was achieved through the pre-fermentation of Chinese cabbage wastes (CCW), and the effects of pH on the metabolic flow of lactic acid and hexanoic acid yield during CE reaction were investigated. The coexistence of Lactobacillus, Caproiciproducens, and Acinetobacter at pH 5.5 facilitated the CE process driven by lactic acid, obtaining the highest hexanoic acid yield of 5.01 +/- 0.01 g COD/L. At pH 6.0, the high abundance of propionic acid-producing bacteria, such as Blautia and Succiniclasticum, converted lactic acid to propionic acid via the acrylate pathway, resulting in low selectivity of hexanoic acid. Without pH control, acetic acid was the main product due to the low pH at the initial stage of fermentation.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Product",
+        "text": "lactic acid"
+      },
+      {
+        "id": "E2",
+        "type": "Product",
+        "text": "hexanoic acid"
+      },
+      {
+        "id": "E3",
+        "type": "Substrate",
+        "text": "Chinese cabbage wastes (CCW)"
+      },
+      {
+        "id": "E4",
+        "type": "Microorganism",
+        "text": "Lactobacillus"
+      },
+      {
+        "id": "E5",
+        "type": "Microorganism",
+        "text": "Caproiciproducens"
+      },
+      {
+        "id": "E6",
+        "type": "Microorganism",
+        "text": "Acinetobacter"
+      },
+      {
+        "id": "E7",
+        "type": "Production Conditions",
+        "text": "ph 5.5"
+      },
+      {
+        "id": "E8",
+        "type": "Yield",
+        "text": "5.01 +/- 0.01 g COD/L g/L"
+      },
+      {
+        "id": "E9",
+        "type": "Microorganism",
+        "text": "Blautia"
+      },
+      {
+        "id": "E10",
+        "type": "Microorganism",
+        "text": "Succiniclasticum"
+      },
+      {
+        "id": "E11",
+        "type": "Product",
+        "text": "propionic acid"
+      },
+      {
+        "id": "E12",
+        "type": "Production Conditions",
+        "text": "ph 6.0"
+      },
+      {
+        "id": "E13",
+        "type": "Product",
+        "text": "acetic acid"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "produced_by",
+        "head": "E1",
+        "tail": "E4"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E2",
+        "tail": "E8"
+      },
+      {
+        "id": "R6",
+        "type": "produced_by",
+        "head": "E11",
+        "tail": "E9"
+      },
+      {
+        "id": "R7",
+        "type": "produced_by",
+        "head": "E11",
+        "tail": "E10"
+      },
+      {
+        "id": "R10",
+        "type": "produced_by",
+        "head": "E13",
+        "tail": "E4"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "abstract": "Xylooligosaccharides (XOS) from woody biomass were evaluated as a substrate for secondary lactic acid bacteria (LAB) fermentation in sour beer production. XOS were extracted from birch (Betula pubescens) and added to beer to promote the growth of Lactobacillus brevis BSO 464. Growth, pH, XOS degradation, and metabolic products were monitored throughout fermentations, and the final beer was evaluated sensorically. XOS were utilized, metabolic compounds were produced (1800 mg/L lactic acid), and pH was reduced from 4.1 to 3.6. Secondary fermentation changed sensory properties significantly, and the resulting sour beer was assessed as similar to a commercial reference in multiple attributes, including acidic taste. Overall, secondary LAB fermentation induced by wood-derived XOS provided a new approach to successfully produce sour beer with reduced fermentation time (from 1-3 years to 4 weeks). The presented results demonstrate how hemicellulosic biomass can be valorized for beverage production and to obtain sour beer with improved process control.",
+    "entities": [
+      {
+        "id": "E1",
+        "type": "Substrate",
+        "text": "Xylooligosaccharides (XOS) from woody biomass"
+      },
+      {
+        "id": "E2",
+        "type": "Microorganism",
+        "text": "Lactobacillus brevis bso 464"
+      },
+      {
+        "id": "E3",
+        "type": "Product",
+        "text": "1800 mg/L lactic acid"
+      },
+      {
+        "id": "E4",
+        "type": "Production Process",
+        "text": "secondary lactic acid bacteria (LAB) fermentation"
+      },
+      {
+        "id": "E5",
+        "type": "Substrate",
+        "text": "birch (Betula pubescens)"
+      },
+      {
+        "id": "E6",
+        "type": "Production Conditions",
+        "text": "ph was reduced from pH 4.pH 1 to pH 3.pH 6"
+      },
+      {
+        "id": "E7",
+        "type": "Yield",
+        "text": "1800 mg/L"
+      },
+      {
+        "id": "E8",
+        "type": "Product Application",
+        "text": "sour beer production"
+      },
+      {
+        "id": "E9",
+        "type": "Yield",
+        "text": "reduced fermentation time (from 1-3 years to 4 weeks) g/L"
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "uses_substrate",
+        "head": "E4",
+        "tail": "E1"
+      },
+      {
+        "id": "R2",
+        "type": "produced_by",
+        "head": "E3",
+        "tail": "E2"
+      },
+      {
+        "id": "R3",
+        "type": "derived_from",
+        "head": "E3",
+        "tail": "E1"
+      },
+      {
+        "id": "R4",
+        "type": "has_yield",
+        "head": "E3",
+        "tail": "E7"
+      },
+      {
+        "id": "R5",
+        "type": "performed_under",
+        "head": "E4",
+        "tail": "E6"
+      },
+      {
+        "id": "R6",
+        "type": "applied_in",
+        "head": "E3",
+        "tail": "E8"
+      },
+      {
+        "id": "R7",
+        "type": "has_yield",
+        "head": "E4",
+        "tail": "E9"
+      }
+    ]
+  }
+]

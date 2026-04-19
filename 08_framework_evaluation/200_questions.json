@@ -1,0 +1,2241 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes, under what operational framework is semi-continuous secondary fermentation typically performed to enable continuous product recovery while maintaining microbial activity?",
+      "options": [
+        "batch-wise thermal cycling with intermittent centrifugation",
+        "fed-batch dilution using gravity-based settling tanks",
+        "pulsed aeration combined with enzymatic hydrolysis modules",
+        "fermentation-filtration cycle through the combination of fixed devices, fermentation tanks and membrane separation systems"
+      ],
+      "answer": "fermentation-filtration cycle through the combination of fixed devices, fermentation tanks and membrane separation systems"
+    },
+    {
+      "id": 2,
+      "type": "true_false",
+      "question": "The fermentation of yoghurt milk base results in a titratable acidity ranging from 120 to 135 degrees T per liter, reflecting the metabolic activity of lactic acid bacteria during the fermentation process.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 3,
+      "type": "true_false",
+      "question": "The process involving the mixing of sphingomyelin and sheep milk uses sphingomyelin as the substrate in the biochemical reaction.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "question": "Thiobarbituric acid reactive substances (TBARS) values are derived from fermented salmon fillets rather than fermented whole carp.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 5,
+      "type": "true_false",
+      "question": "The fermentation of raw material with lactic acid bacteria utilizes as substrate either the dry powder of the plant mixture or the mixed juice derived from it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "In the context of microbial metabolic pathways that bypass traditional fermentation routes, which substrate is directly utilized by certain bacterial strains to generate branched-chain fatty acids and related metabolites?",
+      "options": [
+        "Pyruvate",
+        "Acetyl-CoA",
+        "Lactate",
+        "2-ketoisocaproate"
+      ],
+      "answer": "2-ketoisocaproate"
+    },
+    {
+      "id": 7,
+      "type": "multiple_response",
+      "question": "Which of the following are true characteristics of fermentation by this kind of isolated strain?",
+      "options": [
+        "Uses Sichuan pickle as substrate",
+        "Performed under alkaline environment",
+        "Requires high salinity for optimal activity",
+        "Produces ethanol as primary end product",
+        "Thrives best in acidic pH conditions"
+      ],
+      "answer": [
+        "Uses Sichuan pickle as substrate",
+        "Performed under alkaline environment"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "In traditional sourdough fermentation processes initiated with a starter culture and maintained through backslopping, which substrate is consistently utilized as the foundational medium for microbial growth and metabolic activity?",
+      "options": [
+        "Whey",
+        "Molasses",
+        "Soybean meal",
+        "Flour"
+      ],
+      "answer": "Flour"
+    },
+    {
+      "id": 9,
+      "type": "true_false",
+      "question": "The substrates for alcoholic fermentation are produced by the yeast strain Saccharomyces thermophilus under standard industrial fermentation conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "In the context of enzymatic cleavage during protein purification workflows, which enzyme is specifically employed to hydrolyze peptide bonds in substrate proteins to facilitate downstream analysis or functional modification?",
+      "options": [
+        "Amylase",
+        "Lipase",
+        "Cellulase",
+        "Protease"
+      ],
+      "answer": "Protease"
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation, what is typically yielded in significant quantities during the production of a fermented black soybean milk beverage due to active microbial metabolism?",
+      "options": [
+        "high number of viable bacteria",
+        "elevated ethanol concentration",
+        "increased lipid oxidation products",
+        "accumulation of mycotoxins"
+      ],
+      "answer": "high number of viable bacteria"
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "In the context of industrial bioprocessing involving saccharifying enzymolysis followed by solid-state fermentation, which substrate is specifically utilized to facilitate the breakdown and conversion of complex polysaccharides into fermentable sugars?",
+      "options": [
+        "Corn starch",
+        "Wheat bran",
+        "Cellulose powder",
+        "Dioscorea material"
+      ],
+      "answer": "Dioscorea material"
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "In the context of preparing a fermentation mattress material matrix for pig housing systems designed to enhance microbial decomposition and odor control, which organic substrate is specifically utilized as a foundational component due to its structural porosity and carbon-rich composition?",
+      "options": [
+        "Rice husk",
+        "Wheat bran",
+        "Sawdust",
+        "Bamboo powder"
+      ],
+      "answer": "Bamboo powder"
+    },
+    {
+      "id": 14,
+      "type": "true_false",
+      "question": "Germinated brown rice uses white rice as its substrate during the germination process.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "In the context of artisanal dairy product preservation, which group of microorganisms is primarily responsible for the biochemical transformations that lead to the characteristic texture and flavor profile of dried cheese?",
+      "options": [
+        "Lactic acid bacteria",
+        "Acetic acid bacteria",
+        "Propionic acid bacteria",
+        "Butyric acid bacteria"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 16,
+      "type": "true_false",
+      "question": "The strain Lactobacillus acidophilus is responsible for the biosynthesis of organic phosphates as a direct metabolic product under standard fermentation conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 17,
+      "type": "true_false",
+      "question": "Class III bacteriocins are produced by the bacterial strain Lactobacillus acidophilus NCFM under standard laboratory growth conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation, both liquid- and solid-state techniques are commonly employed for the microbial production of which category of compounds derived from tailored metabolic pathways?",
+      "options": [
+        "commercial acids",
+        "synthetic polymers",
+        "radioactive isotopes",
+        "volatile alcohols"
+      ],
+      "answer": "commercial acids"
+    },
+    {
+      "id": 19,
+      "type": "multiple_response",
+      "question": "Which of the following are true characteristics or properties of bacterial exopolysaccharides (EPSs)?",
+      "options": [
+        "Derived from glucose",
+        "Yield is quantitatively dependent on growth conditions",
+        "Composed primarily of amino acids",
+        "Synthesized exclusively under anaerobic conditions",
+        "Function as intracellular energy storage molecules"
+      ],
+      "answer": [
+        "Derived from glucose",
+        "Yield is quantitatively dependent on growth conditions"
+      ]
+    },
+    {
+      "id": 20,
+      "type": "true_false",
+      "question": "The fermentation of lignocellulosic residues utilizes not-digestible carbohydrates as a substrate, enabling microbial conversion of otherwise indigestible plant biomass into valuable metabolites.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "In the context of industrial yogurt production, optimizing the fermentation process through strain selection and controlled environmental parameters most directly results in which measurable outcome?",
+      "options": [
+        "Increased viscosity of the final product",
+        "Enhanced microbial diversity in the culture",
+        "Decreased the fermentation time",
+        "Higher lactose retention post-fermentation"
+      ],
+      "answer": "Decreased the fermentation time"
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "In the context of exopolysaccharide biosynthesis by Weissella confusa E392 during industrial fermentation, what is the precise structural characteristic of the dextran produced in terms of branching linkage composition?",
+      "options": [
+        "2.7% alpha-(1-->3)-linked branches",
+        "5.4% beta-(1-->6)-linked branches",
+        "1.8% alpha-(1-->4)-linked branches",
+        "3.9% beta-(1-->3)-linked branches"
+      ],
+      "answer": "2.7% alpha-(1-->3)-linked branches"
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Which substrate is primarily utilized in the fermentation process of salt-reduced soy sauce?",
+      "options": [
+        "Maltose",
+        "Vinegar",
+        "Whey protein",
+        "soy sauce"
+      ],
+      "answer": "soy sauce"
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question": "What is a characteristic outcome associated with the RUSITEC system in microbial fermentation studies?",
+      "options": [
+        "Higher microbial yield",
+        "No change in microbial activity",
+        "Increased gas production",
+        "lower microbial yield"
+      ],
+      "answer": "lower microbial yield"
+    },
+    {
+      "id": 25,
+      "type": "true_false",
+      "question": "The Box-Behnken experimental design model is appropriately applied in bioprocess optimization studies involving microbial utilization of cheese whey as a substrate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "In the context of enzymatic depolymerization of chitosan to produce bioactive oligomers, which metric most accurately reflects the yield efficiency when quantifying the conversion output?",
+      "options": [
+        "chitosan content of 92.3%",
+        "molecular weight reduction of 85 kDa",
+        "degree of deacetylation at 78%",
+        "solubility increase by 40% in aqueous medium"
+      ],
+      "answer": "chitosan content of 92.3%"
+    },
+    {
+      "id": 27,
+      "type": "true_false",
+      "question": "A soil activator applied at a dilution of 200 times yields an effective concentration measured in grams per liter, consistent with standard agronomic formulations for microbial soil amendments.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "In the traditional Brazilian fermentation process used to produce polvilho azedo, which group of microorganisms is primarily responsible for generating the characteristic sour flavor and textural properties through metabolic acidification?",
+      "options": [
+        "Acid lactic bacteria",
+        "Acetic acid bacteria",
+        "Propionic acid bacteria",
+        "Butyric acid clostridia"
+      ],
+      "answer": "Acid lactic bacteria"
+    },
+    {
+      "id": 29,
+      "type": "true_false",
+      "question": "The ensiling of forage into 20-L mini silos results in a fermentation yield characterized by the lowest pH value, with statistical significance at p < 0.001, indicating a highly acidic environment conducive to preservation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 30,
+      "type": "true_false",
+      "question": "The biosynthesis of C-17 bacillomycin D in optimized fermentation conditions yields 216.6 mg/L as a quantifiable titer in the culture broth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "question": "In the context of developing functional confectionery products with bioactive properties, what is the maximum reported yield of antimicrobial activity achievable when formulating gummy candies with incorporated natural antimicrobial agents?",
+      "options": [
+        "up to 3%",
+        "approximately 10%",
+        "as high as 25%",
+        "typically over 50%"
+      ],
+      "answer": "up to 3%"
+    },
+    {
+      "id": 32,
+      "type": "true_false",
+      "question": "The fermentation process involved in producing brown fermented reduced milk utilizes whole milk as its primary substrate rather than reduced milk.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 33,
+      "type": "true_false",
+      "question": "The HL content significantly increased in 50G (P < 0.05) g/L under the experimental conditions tested.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 34,
+      "type": "true_false",
+      "question": "Pyroglutamic acid is present in concentrations ranging from 51.65 to 277.37 milligrams per 100 grams of dry matter, reflecting its measurable accumulation in biological or processed samples under standard analytical conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "question": "Which microorganism is known to produce hexadecylpiridinium?",
+      "options": [
+        "Escherichia coli",
+        "Saccharomyces cerevisiae",
+        "Bacillus subtilis",
+        "Lactobacillus pentosus"
+      ],
+      "answer": "Lactobacillus pentosus"
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "question": "In the biochemical characterization of porphyrin derivatives during heme biosynthesis under conditions of iron deficiency, which measurable parameter is most directly associated with the accumulation of zinc protoporphyrin IX?",
+      "options": [
+        "highest content of Znpp",
+        "lowest enzymatic activity of ferrochelatase",
+        "greatest increase in mitochondrial membrane potential",
+        "peak absorption at 420 nm in spectrophotometric assays"
+      ],
+      "answer": "highest content of Znpp"
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "question": "In the context of industrial feed formulation involving crushing, mixing, optional extrusion, and cutting processes, which compound is specifically utilized as a substrate to fulfill functional nutritional or textural roles in the final product?",
+      "options": [
+        "Calcium carbonate",
+        "Monocalcium phosphate",
+        "Dicalcium phosphate",
+        "Calcium dihydrogen diphosphate"
+      ],
+      "answer": "Calcium dihydrogen diphosphate"
+    },
+    {
+      "id": 38,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation for animal feed production, which outcome is most directly associated with feed that has been microbially processed to enhance its nutritional profile?",
+      "options": [
+        "increased feeding value",
+        "reduced microbial load",
+        "higher moisture retention",
+        "accelerated spoilage rate"
+      ],
+      "answer": "increased feeding value"
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "question": "In the context of amino acid biosynthesis during lactic acid fermentation, which bacterial species is primarily responsible for the intracellular production of leucine?",
+      "options": [
+        "Escherichia coli",
+        "Bacillus subtilis",
+        "Saccharomyces cerevisiae",
+        "Lactobacillus plantarum"
+      ],
+      "answer": "Lactobacillus plantarum"
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "question": "In the context of continuous fixed bed reactor systems employed for microbial biotransformation processes, which substrate is specifically utilized to support sustained metabolic activity and product formation in industrial-scale fermentations?",
+      "options": [
+        "Molasses",
+        "Corn steep liquor",
+        "Deproteinized whey",
+        "Sodium acetate"
+      ],
+      "answer": "Deproteinized whey"
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "question": "Which microorganism is primarily responsible for the fermentation process in ginger jam production?",
+      "options": [
+        "Saccharomyces cerevisiae",
+        "Escherichia coli",
+        "Bacillus subtilis",
+        "Lactic acid bacteria"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 42,
+      "type": "true_false",
+      "question": "Agricultural microbial enzymes are predominantly produced by Escherichia coli under standard industrial fermentation protocols.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 43,
+      "type": "true_false",
+      "question": "The exopolysaccharide dextran, when produced under standard fermentation conditions, exhibits a molar mass of 3,244,000 g/mol per gram per liter of yield.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 44,
+      "type": "true_false",
+      "question": "Butane-dioic acid and its diethyl ester are compounds that can be derived from the chemical composition of white wine as a result of fermentation processes involving specific microbial and enzymatic activities.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "question": "In the context of food science and microbial metabolite characterization, organic and phenolic acids produced during fermentation are most directly associated with which functional property due to their ability to neutralize free radicals and mitigate oxidative stress?",
+      "options": [
+        "antibiotic resistance",
+        "enzyme inhibition",
+        "membrane fluidity modulation",
+        "antioxidant potential"
+      ],
+      "answer": "antioxidant potential"
+    },
+    {
+      "id": 46,
+      "type": "multiple_choice",
+      "question": "In the context of central carbon metabolism in facultative anaerobes such as Escherichia coli, which monosaccharide is catabolized via enzymatic conversion into glucose-6-phosphate and subsequently enters the glycolytic pathway to generate ATP and metabolic intermediates?",
+      "options": [
+        "Fructose",
+        "Ribose",
+        "Mannose",
+        "Galactose"
+      ],
+      "answer": "Galactose"
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "question": "Which substrate is utilized by the aerobic plant fibrous-bed bioreactor (APFB) in its operational process?",
+      "options": [
+        "Cellulose",
+        "Chitin",
+        "Polyethylene glycol",
+        "poly-E-(L)-lysine (PL)"
+      ],
+      "answer": "poly-E-(L)-lysine (PL)"
+    },
+    {
+      "id": 48,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes aimed at producing microcapsule particles encapsulating fruit pulp, which minimum concentration of glucose in the base material is required to support effective microbial activity and structural formation?",
+      "options": [
+        "1 wt.% or more of glucose",
+        "3 wt.% or more of glucose",
+        "5 wt.% or more of glucose",
+        "0.5 wt.% or more of glucose"
+      ],
+      "answer": "5 wt.% or more of glucose"
+    },
+    {
+      "id": 49,
+      "type": "true_false",
+      "question": "The fermentation agent used in kefir production includes Acetic acid bacteria, which contribute to the microbial consortium responsible for its characteristic biochemical transformations.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 50,
+      "type": "multiple_choice",
+      "question": "In the context of alkaline hydrolysis protocols for biomolecular degradation, which condition is typically maintained when a sample is treated with 0.5% sodium hydroxide solution for 8 hours to ensure consistent reaction kinetics?",
+      "options": [
+        "hydrolytic temperature at 60°C degrees c",
+        "ambient pressure at sea level",
+        "pH stabilized at 4.5",
+        "continuous ultrasonic agitation at 40 kHz"
+      ],
+      "answer": "hydrolytic temperature at 60°C degrees c"
+    },
+    {
+      "id": 51,
+      "type": "true_false",
+      "question": "The production of 1-octen-3-ol in microbial cultures is significantly decreased under the experimental conditions tested.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 52,
+      "type": "true_false",
+      "question": "Eleven major metabolites in central carbon metabolism are biochemically derived from glucose through pathways such as glycolysis, the pentose phosphate pathway, and downstream anabolic routes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 53,
+      "type": "true_false",
+      "question": "The method of production of cheese with mold uses whey protein isolate as its primary substrate rather than milk serum.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 54,
+      "type": "multiple_choice",
+      "question": "In the context of microbial fermentation for bioactive compound production, which bacterial strain is responsible for generating TMC3115 inactivated fermentation broth?",
+      "options": [
+        "Lactobacillus acidophilus ATCC 4356",
+        "Bifidobacterium longum subsp. infantis JCM 7009",
+        "Escherichia coli K-12 MG1655",
+        "B.bifidum strain tmc3115 (cgmcc 8462)"
+      ],
+      "answer": "B.bifidum strain tmc3115 (cgmcc 8462)"
+    },
+    {
+      "id": 55,
+      "type": "multiple_choice",
+      "question": "In studies examining the metabolic behavior of heterocyclic amine derivatives such as Glu-P-1 during hepatic biotransformation, which term best characterizes its interaction with cytochrome P450 enzymes under standard physiological conditions?",
+      "options": [
+        "not effectively bound",
+        "highly sequestered",
+        "covalently immobilized",
+        "allosterically activated"
+      ],
+      "answer": "not effectively bound"
+    },
+    {
+      "id": 56,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes, particularly when monitoring redox-sensitive biochemical transitions prior to active microbial metabolism, which parameter is most directly applied to determine the appropriate termination point of the pre-fermentation phase?",
+      "options": [
+        "Initial inoculum density",
+        "Dissolved oxygen saturation threshold",
+        "Maximum enzymatic induction rate",
+        "Basis for the end of pre fermentation"
+      ],
+      "answer": "Basis for the end of pre fermentation"
+    },
+    {
+      "id": 57,
+      "type": "multiple_choice",
+      "question": "In the context of sustainable materials engineering, which industrial application directly utilizes bio-based building blocks derived from renewable biomass to replace petroleum-derived polymers?",
+      "options": [
+        "Bioethanol distillation",
+        "Bioplastic production",
+        "Biofertilizer formulation",
+        "Bioremediation of heavy metals"
+      ],
+      "answer": "Bioplastic production"
+    },
+    {
+      "id": 58,
+      "type": "multiple_choice",
+      "question": "In the context of non-thermal food processing technologies applied to dairy products, how does high hydrostatic pressure (HHP) treatment of milk influence the kinetics of volatile compound generation during storage or maturation?",
+      "options": [
+        "decreased significantly the volatile compound formation rate",
+        "had no measurable effect on volatile compound formation rate",
+        "altered the profile but not the rate of volatile compound formation",
+        "increased significantly the volatile compound formation rate"
+      ],
+      "answer": "increased significantly the volatile compound formation rate"
+    },
+    {
+      "id": 59,
+      "type": "true_false",
+      "question": "Simultaneous saccharification and solid state fermentation (SSF) is typically performed under semi-sterile conditions to balance microbial contamination risks with process cost-effectiveness in industrial bioprocessing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 60,
+      "type": "true_false",
+      "question": "Acid-adapted L. monocytogenes is produced by Escherichia coli under conditions of low pH stress.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 61,
+      "type": "true_false",
+      "question": "The microbial production of isoprene under standard laboratory fermentation conditions yields 0.45 g/L, reflecting optimized metabolic flux through the methylerythritol phosphate pathway.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 62,
+      "type": "multiple_choice",
+      "question": "Which substrate is utilized in vivo in the ceca of gnotobiotic animals according to established metabolic studies?",
+      "options": [
+        "Sucrose",
+        "Fructose",
+        "Cellulose",
+        "lactose"
+      ],
+      "answer": "lactose"
+    },
+    {
+      "id": 63,
+      "type": "multiple_choice",
+      "question": "In the context of composting processes that involve mechanical manipulation such as stacking and turning to enhance microbial degradation and organic matter stabilization, which naturally occurring organic compound is most directly utilized as a substrate to facilitate humification and improve soil structure?",
+      "options": [
+        "Cellulose",
+        "Lignin",
+        "Chitin",
+        "humic acid"
+      ],
+      "answer": "humic acid"
+    },
+    {
+      "id": 64,
+      "type": "multiple_choice",
+      "question": "In the context of thermal processing for microbial safety in dairy production, which substrate is most commonly subjected to pasteurization at 72°C for 3 seconds to ensure pathogen reduction while preserving nutritional quality?",
+      "options": [
+        "Whey protein concentrate",
+        "Soybean extract",
+        "Fruit juice concentrate",
+        "Milk samples"
+      ],
+      "answer": "Milk samples"
+    },
+    {
+      "id": 65,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes aimed at optimizing inulinase production, which medium volume has been experimentally established as the standard condition under which this enzymatic activity is typically performed?",
+      "options": [
+        "135 ml medium volume",
+        "250 ml medium volume",
+        "50 ml medium volume",
+        "500 ml medium volume"
+      ],
+      "answer": "135 ml medium volume"
+    },
+    {
+      "id": 66,
+      "type": "multiple_choice",
+      "question": "In the context of bioprocess optimization using computational fluid dynamics-based simulation designs for microbial cultivation, which substrate is most directly leveraged to model nutrient transport and metabolic efficiency in lactic acid-producing fermentations?",
+      "options": [
+        "Corn steep liquor",
+        "Cheese whey",
+        "Soybean oil",
+        "Ammonium chloride"
+      ],
+      "answer": "Cheese whey"
+    },
+    {
+      "id": 67,
+      "type": "true_false",
+      "question": "Isoquercitrin is produced by Saccharomyces cerevisiae during standard alcoholic fermentation processes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 68,
+      "type": "true_false",
+      "question": "Conventional extraction methods utilize the root system as the primary substrate for bioactive compound isolation, rather than its skin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 69,
+      "type": "multiple_choice",
+      "question": "In the context of industrial bioprocessing, which carbohydrate substrate is most commonly employed in simulated moving bed chromatography systems to facilitate efficient separation and purification of biomolecules derived from microbial fermentation?",
+      "options": [
+        "Glucose",
+        "Xylose",
+        "Sucrose",
+        "Lactose"
+      ],
+      "answer": "Glucose"
+    },
+    {
+      "id": 70,
+      "type": "true_false",
+      "question": "Adding humic acid to the fermented mixture of lees, straw, and animal excrement, followed by uniform mixing, uses substrate manure as the primary fibrous structural component in the process.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 71,
+      "type": "multiple_choice",
+      "question": "In the context of fermented seafood-based functional beverages, which microorganism is primarily responsible for the bioconversion and stabilization processes that characterize steamed crab composite beverage production?",
+      "options": [
+        "Saccharomyces cerevisiae",
+        "Aspergillus oryzae",
+        "Escherichia coli",
+        "Lactic acid fungus"
+      ],
+      "answer": "Lactic acid fungus"
+    },
+    {
+      "id": 72,
+      "type": "multiple_choice",
+      "question": "In the context of microbial metabolite biosynthesis, which group of microorganisms is primarily responsible for the production of Rh2, a compound associated with specific fermentation pathways?",
+      "options": [
+        "Lactic acid bacteria",
+        "Methanogenic archaea",
+        "Sulfate-reducing bacteria",
+        "Filamentous fungi"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 73,
+      "type": "true_false",
+      "question": "ABT fermented milks are produced by the bacterial strain Bifidobacterium longum as the primary fermentative microorganism.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 74,
+      "type": "true_false",
+      "question": "Microbial or enzymatic fermentation of milk involves the utilization of milk proteins as a substrate for metabolic activity by fermentative microorganisms.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 75,
+      "type": "multiple_choice",
+      "question": "In the context of plant signaling and microalgal biochemistry, which organism is known to produce jasmonic acid as part of its secondary metabolic pathways?",
+      "options": [
+        "Saccharomyces cerevisiae",
+        "Escherichia coli",
+        "Arabidopsis thaliana",
+        "Chlorella"
+      ],
+      "answer": "Chlorella"
+    },
+    {
+      "id": 76,
+      "type": "multiple_choice",
+      "question": "In the context of microbial metabolism associated with gut microbiota and the biosynthesis of specific dihydroxy acids, which bacterial group is most directly responsible for the high-level production of dihydrodipicolinate (DHD) and dihydrogalactose (DHG)?",
+      "options": [
+        "Escherichia coli strains",
+        "Lactobacillus acidophilus strains",
+        "Clostridium difficile strains",
+        "Bifidobacterium strains"
+      ],
+      "answer": "Bifidobacterium strains"
+    },
+    {
+      "id": 77,
+      "type": "true_false",
+      "question": "Lactate concentrations in anaerobic environments such as the human gastrointestinal tract or fermented dairy products are primarily produced by Lactobacillus spp. through the enzymatic reduction of pyruvate during homolactic fermentation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 78,
+      "type": "multiple_choice",
+      "question": "Which microorganism is responsible for producing probiotic blueberry jam?",
+      "options": [
+        "Lactobacillus rhamnosus GG",
+        "Bifidobacterium lactis HN019",
+        "Saccharomyces boulardii CNCM I-745",
+        "P. acidilactici m-3"
+      ],
+      "answer": "P. acidilactici m-3"
+    },
+    {
+      "id": 79,
+      "type": "multiple_choice",
+      "question": "In the context of developing sustainable bioprocesses for lactic acid production at laboratory scale, which substrate is specifically utilized to support microbial fermentation due to its inherent low pH and nutrient profile?",
+      "options": [
+        "Sweet whey",
+        "Acidic whey",
+        "Skim milk powder",
+        "Corn steep liquor"
+      ],
+      "answer": "Acidic whey"
+    },
+    {
+      "id": 80,
+      "type": "multiple_choice",
+      "question": "In the context of seafood spoilage assessment, which analytical outcome is statistically associated (p < 0.01) with increased microbial degradation as quantified by volatile basic nitrogen expressed as a percentage of total nitrogen?",
+      "options": [
+        "lower concentrations of trimethylamine oxide",
+        "elevated pH without statistical significance",
+        "reduced aerobic plate counts over time",
+        "higher (p < 0.01) levels of volatile basic nitrogen (VBN %TN)"
+      ],
+      "answer": "higher (p < 0.01) levels of volatile basic nitrogen (VBN %TN)"
+    },
+    {
+      "id": 81,
+      "type": "true_false",
+      "question": "D-lactate dehydrogenase (D-LDH) is the enzyme responsible for producing L-lactic acid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 82,
+      "type": "multiple_choice",
+      "question": "In the operation of plastic composite support (PCS) biofilm stirred tank reactors for ligninolytic enzyme studies, which substrate concentration is specifically utilized to induce and monitor enzymatic activity under standard experimental conditions?",
+      "options": [
+        "5 mM glucose",
+        "10 mM ammonium sulfate",
+        "2 mM hydrogen peroxide",
+        "3 mM veratryl alcohol"
+      ],
+      "answer": "3 mM veratryl alcohol"
+    },
+    {
+      "id": 83,
+      "type": "multiple_choice",
+      "question": "In the context of microbial metabolism during fermentation processes, which bacterial genus is primarily responsible for the biosynthesis of D-mannose, D-galactose, and L-arabinose as metabolic byproducts?",
+      "options": [
+        "Escherichia spp.",
+        "Bacillus spp.",
+        "Pseudomonas spp.",
+        "Lactobacillus spp."
+      ],
+      "answer": "Lactobacillus spp."
+    },
+    {
+      "id": 84,
+      "type": "true_false",
+      "question": "The fermentation process in sausage models involves the utilization of myofibrillar proteins as a substrate by microbial cultures to drive biochemical transformations that contribute to texture and flavor development.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 85,
+      "type": "true_false",
+      "question": "Aseptic cheese is produced through the metabolic activity of non-starter lactic acid bacteria, which contribute to flavor development and textural maturation during ripening.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 86,
+      "type": "true_false",
+      "question": "Yeast extract is a rich source of B vitamins and amino acids for fermentation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 87,
+      "type": "true_false",
+      "question": "The upstream processing of agave fructans uses cellulose as its primary substrate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 88,
+      "type": "true_false",
+      "question": "The common yeast Saccharomyces cerevisiae utilizes wheat bread as a substrate during fermentation to produce carbon dioxide and ethanol, which contribute to leavening and flavor development in baked goods.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 89,
+      "type": "multiple_choice",
+      "question": "Which substrate is primarily utilized in sequentially fermented (MLF) processes?",
+      "options": [
+        "Apple cider",
+        "Wheat bran",
+        "Soy lecithin",
+        "mulberry juices"
+      ],
+      "answer": "mulberry juices"
+    },
+    {
+      "id": 90,
+      "type": "true_false",
+      "question": "Novel nano-inspired techniques utilize organic wastes as a substrate for the development of sustainable bioprocesses and value-added product synthesis.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 91,
+      "type": "multiple_choice",
+      "question": "Which substrate is specifically utilized in the process of secondary fermenting?",
+      "options": [
+        "Lactose",
+        "Sucralose",
+        "Maltodextrin",
+        "crystal sugar"
+      ],
+      "answer": "crystal sugar"
+    },
+    {
+      "id": 92,
+      "type": "true_false",
+      "question": "The extraction of steamed lily using a solvent system comprising water, alcohols containing 1 to 4 carbon atoms, or their mixtures yields an extract, with mixed solvents being a valid and applicable substrate for this process.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 93,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation for antibiotic production, what is the typical volumetric yield of penicillin achieved under optimized batch culture conditions using high-producing strains of Penicillium chrysogenum?",
+      "options": [
+        "15 g/L",
+        "60 g/L",
+        "120 g/L",
+        "5 g/L"
+      ],
+      "answer": "60 g/L"
+    },
+    {
+      "id": 94,
+      "type": "multiple_choice",
+      "question": "What is the primary goal associated with the development of blue pigment in industrial applications?",
+      "options": [
+        "Reduce environmental impact",
+        "Enhance color saturation only",
+        "Lower production temperature",
+        "improve the yield of the blue pigment"
+      ],
+      "answer": "improve the yield of the blue pigment"
+    },
+    {
+      "id": 95,
+      "type": "multiple_choice",
+      "question": "In the context of ensiling forage to enhance fermentation stability and nutrient preservation, which substrate is specifically incorporated at a 9% inclusion rate to support microbial activity and improve silage quality?",
+      "options": [
+        "Barley straw",
+        "Wheat bran",
+        "Soybean hulls",
+        "9% maize meal"
+      ],
+      "answer": "9% maize meal"
+    },
+    {
+      "id": 96,
+      "type": "multiple_choice",
+      "question": "In the context of traditional soybean fermentation processes used to produce foods such as tempeh or certain soy-based yogurts, which group of microorganisms is primarily responsible for generating lactic acid and contributing to flavor development and preservation?",
+      "options": [
+        "Acetic acid bacteria",
+        "Saccharomyces cerevisiae",
+        "Bacillus subtilis",
+        "Lactic acid bacteria"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 97,
+      "type": "multiple_choice",
+      "question": "In the context of microbial electron transfer kinetics during anaerobic respiration, which range represents the experimentally determined electron transfer coefficient associated with maximal biomass yield in gram-negative electroactive bacteria under standard laboratory conditions?",
+      "options": [
+        "from 0.012 to 0.018 s(-1) g/L",
+        "from 0.045 to 0.052 s(-1) g/L",
+        "from 0.029 to 0.034 s(-1) g/L",
+        "from 0.067 to 0.073 s(-1) g/L"
+      ],
+      "answer": "from 0.029 to 0.034 s(-1) g/L"
+    },
+    {
+      "id": 98,
+      "type": "true_false",
+      "question": "The process of separate and co-fermented fermentation utilizes soy whey as its primary substrate rather than okara.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 99,
+      "type": "true_false",
+      "question": "Algae biomass cannot be used for lactic acid fermentation due to the lack of carbohydrates.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 100,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation for food preservation and flavor development, which group of microorganisms is primarily responsible for the biosynthesis of acid components that lower pH and inhibit spoilage organisms?",
+      "options": [
+        "Lactic acid bacteria",
+        "Acetic acid bacteria",
+        "Saccharomyces cerevisiae",
+        "Bacillus subtilis"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 101,
+      "type": "true_false",
+      "question": "Fully aerobic metabolism uses lactate as its primary substrate for energy production in most eukaryotic cells.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 102,
+      "type": "true_false",
+      "question": "The cheese flavor imparting agent is produced by the bacterial strain Lactobacillus delbrueckii under standard dairy fermentation conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 103,
+      "type": "true_false",
+      "question": "The microbial strain EPS-YL7 demonstrates a yield of 90.49% under optimized bioprocess conditions, indicating high metabolic efficiency in the targeted production pathway.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 104,
+      "type": "true_false",
+      "question": "Betaine is a compatible solute that can help lactic acid bacteria survive osmotic stress.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 105,
+      "type": "true_false",
+      "question": "Fermentation conducted at temperatures between 20 and 30 degrees Celsius over a period of 2 to 3 days utilizes durian concentrate as the substrate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 106,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation using recombinant bacterial strains for biopolymer synthesis, what is the experimentally determined yield of polyhydroxybutyrate (PHB) under optimized batch culture conditions?",
+      "options": [
+        "0.87 g/L",
+        "2.34 g/L",
+        "1.62 g/L",
+        "3.05 g/L"
+      ],
+      "answer": "1.62 g/L"
+    },
+    {
+      "id": 107,
+      "type": "multiple_choice",
+      "question": "A beta-1,4 glucan with 1-6 branches, composed of approximately 83–84 glucose units and a molecular weight of 15,000 Da, is most accurately associated with which natural source in the context of polysaccharide isolation and structural characterization?",
+      "options": [
+        "Citrus junos peel",
+        "Saccharomyces cerevisiae cell wall",
+        "Oryza sativa endosperm",
+        "Aspergillus niger hyphae"
+      ],
+      "answer": "Citrus junos peel"
+    },
+    {
+      "id": 108,
+      "type": "multiple_response",
+      "question": "Which of the following are true characteristics or properties of enterolysin A (EntL)?",
+      "options": [
+        "Applied in large-scale cheese production systems",
+        "Produced by Enterococcus faecalis strain dpc5280",
+        "Secreted by Saccharomyces cerevisiae during fermentation",
+        "Used as a synthetic preservative in soft drinks",
+        "Derived from Lactobacillus plantarum cultures"
+      ],
+      "answer": [
+        "Applied in large-scale cheese production systems",
+        "Produced by Enterococcus faecalis strain dpc5280"
+      ]
+    },
+    {
+      "id": 109,
+      "type": "multiple_choice",
+      "question": "In the context of traditional botanical fermentation processes, Podocarpus macrophyllus fermented liquid is most directly associated with which group of microorganisms responsible for its biochemical transformation?",
+      "options": [
+        "Lactic acid bacteria",
+        "Acetic acid bacteria",
+        "Saccharomyces cerevisiae",
+        "Bacillus subtilis"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 110,
+      "type": "true_false",
+      "question": "Probiotic sour milk consistently contains a viable microbial count exceeding 7.5 log cfu per gram or per liter, which is considered the minimum threshold for therapeutic efficacy in functional dairy products.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 111,
+      "type": "multiple_choice",
+      "question": "In the context of enzyme engineering for improved biocatalytic performance under mildly acidic industrial conditions, which outcome is specifically associated with the GadB1(T171/D294G/Q346H) triple mutant variant when assayed at pH 6.0?",
+      "options": [
+        "Complete loss of enzymatic activity due to destabilizing mutations",
+        "2.5-fold increase in substrate affinity without changes in turnover rate",
+        "Shift in optimal pH from 6.0 to 8.5 with unchanged catalytic efficiency",
+        "25.0-fold increase in catalytic efficiency at pH 6.0 g/L"
+      ],
+      "answer": "25.0-fold increase in catalytic efficiency at pH 6.0 g/L"
+    },
+    {
+      "id": 112,
+      "type": "multiple_response",
+      "question": "Which of the following microorganisms or microbial groups are involved in producing well-fermented fully brown cocoa beans?",
+      "options": [
+        "Selected strains of several of the prevailing microbial species",
+        "Cocoa-derived and cocoa nonspecific strains of (hybrid) yeasts, lab and aab",
+        "Acetic acid bacteria (aab)",
+        "Soil-dwelling filamentous fungi exclusively",
+        "Marine archaea adapted to high salinity"
+      ],
+      "answer": [
+        "Selected strains of several of the prevailing microbial species",
+        "Cocoa-derived and cocoa nonspecific strains of (hybrid) yeasts, lab and aab",
+        "Acetic acid bacteria (aab)"
+      ]
+    },
+    {
+      "id": 113,
+      "type": "multiple_choice",
+      "question": "In the context of microbial biosynthesis pathways for advanced biofuels, branched-chain alcohols such as isobutanol and 3-methyl-1-butanol are most directly derived from which class of metabolic precursors?",
+      "options": [
+        "Aromatic amino acids",
+        "Fatty acid derivatives",
+        "Branched-chain amino acids (BCAA)",
+        "Purine nucleotides"
+      ],
+      "answer": "Branched-chain amino acids (BCAA)"
+    },
+    {
+      "id": 114,
+      "type": "multiple_choice",
+      "question": "In the context of cultivating specific bacterial strains on modified De Man, Rogosa, and Sharpe (MRS) medium to study lipolytic activity, which substrate is selectively supplemented to assess enzymatic hydrolysis of short-chain triglycerides?",
+      "options": [
+        "Oleic acid",
+        "Glycerol",
+        "Lactose",
+        "tributyrin"
+      ],
+      "answer": "tributyrin"
+    },
+    {
+      "id": 115,
+      "type": "true_false",
+      "question": "The fermentation of kiwifruit is mediated by lactic acid bacteria, which metabolize sugars to produce lactic acid as a primary end product.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 116,
+      "type": "multiple_choice",
+      "question": "In the context of microbial metabolism during lactic acid fermentation, which bacterial species is primarily responsible for the biosynthesis and accumulation of total phenolic acids as secondary metabolites?",
+      "options": [
+        "Escherichia coli",
+        "Saccharomyces cerevisiae",
+        "Bacillus subtilis",
+        "Lactobacillus acidophilus"
+      ],
+      "answer": "Lactobacillus acidophilus"
+    },
+    {
+      "id": 117,
+      "type": "true_false",
+      "question": "Decontamination treatments that combine lactic acid with hot water are performed under conditions of 80 degrees Celsius for 30 seconds to ensure microbial reduction.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 118,
+      "type": "multiple_choice",
+      "question": "In the context of immobilized cell fermentation using a two-stage bioreactor system, which gel bead concentrations were experimentally demonstrated to support optimal operational performance under the specified process conditions?",
+      "options": [
+        "25 and 40% gel beads",
+        "33 and 54% gel beads",
+        "45 and 60% gel beads",
+        "20 and 50% gel beads"
+      ],
+      "answer": "33 and 54% gel beads"
+    },
+    {
+      "id": 119,
+      "type": "multiple_choice",
+      "question": "In the context of traditional Korean fermented broth preparation for budae-jjigae, which substrate is fundamentally required by method M1 to initiate and sustain microbial activity during fermentation?",
+      "options": [
+        "Soy protein isolate",
+        "Barley malt extract",
+        "Calcium carbonate",
+        "Water"
+      ],
+      "answer": "Water"
+    },
+    {
+      "id": 120,
+      "type": "multiple_choice",
+      "question": "In the context of microbial biosynthesis of short-chain fatty acids, which bacterial genus is primarily responsible for the production of caproic acid through anaerobic fermentation pathways?",
+      "options": [
+        "Escherichia",
+        "Bacillus",
+        "Pseudomonas",
+        "Clostridium"
+      ],
+      "answer": "Clostridium"
+    },
+    {
+      "id": 121,
+      "type": "true_false",
+      "question": "The L. brevis-fermented extract is derived from a 70% ethanolic extract of C. aurantium flowers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 122,
+      "type": "multiple_choice",
+      "question": "In the context of traditional Asian fermentation processes, which substrate is most commonly employed when maintaining a controlled temperature of 50–55°C over a 3- to 5-day period to facilitate microbial activity and metabolite production?",
+      "options": [
+        "Wheat germ",
+        "Soybean meal",
+        "Corn starch",
+        "Rice bran"
+      ],
+      "answer": "Rice bran"
+    },
+    {
+      "id": 123,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes involving catfish, under which specific pH condition is the controlled biotechnological process optimally performed to ensure microbial stability and product safety?",
+      "options": [
+        "pH 7",
+        "pH 9",
+        "pH 6",
+        "pH 4"
+      ],
+      "answer": "pH 4"
+    },
+    {
+      "id": 124,
+      "type": "multiple_choice",
+      "question": "In studies employing the continuous rumen-simulation technique (RUSITEC) to investigate microbial fermentation dynamics, which substrate is commonly utilized to model energy-rich forage digestion in ruminants?",
+      "options": [
+        "Barley straw",
+        "Wheat bran",
+        "Soybean meal",
+        "maize"
+      ],
+      "answer": "maize"
+    },
+    {
+      "id": 125,
+      "type": "multiple_choice",
+      "question": "In the context of microbial physiology and industrial applications, which group of microorganisms is directly responsible for the biosynthesis of lactic acid through fermentative metabolism, and may also produce extracellular capsules as a virulence or survival factor?",
+      "options": [
+        "Saccharomyces cerevisiae",
+        "Escherichia coli",
+        "Bacillus subtilis",
+        "Lactic acid bacteria"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 126,
+      "type": "true_false",
+      "question": "Aqueous two-phase systems composed of hydrophilic alcohols and phosphate salts utilize an artificial aqueous solution as their substrate to facilitate phase separation and biomolecule partitioning.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 127,
+      "type": "true_false",
+      "question": "Post-acidification in fermented dairy products is primarily produced by the metabolic activity of Streptococcus thermophilus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 128,
+      "type": "true_false",
+      "question": "In vitro gas production trials are typically performed under conditions that follow ensiling for a duration of three months to evaluate fermentation characteristics and substrate degradability.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 129,
+      "type": "true_false",
+      "question": "Selenium-enriched salt typically contains selenium in a concentration range of 1.7 to 3 percent by weight.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 130,
+      "type": "true_false",
+      "question": "Lactic acid bacteria produce dendrobium polysaccharide.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 131,
+      "type": "true_false",
+      "question": "Reactive extraction using trioctylamine in octanol recovers 70% of the total lactate produced.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 132,
+      "type": "true_false",
+      "question": "Carbon flux towards hyaluronic acid precursor formation is primarily derived from lactate rather than glucose in microbial metabolic pathways.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 133,
+      "type": "multiple_choice",
+      "question": "In the context of natural product biosynthesis, which biological entities are directly responsible for the production of Uruguay tea extract through metabolic pathways?",
+      "options": [
+        "Enzymes",
+        "Plasmids",
+        "Ribosomes",
+        "Strains"
+      ],
+      "answer": "Strains"
+    },
+    {
+      "id": 134,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes where lactic acid is the target metabolite, which group of microorganisms is directly responsible for the biosynthesis and accumulation of viable cells that drive this acidogenic activity?",
+      "options": [
+        "Saccharomyces cerevisiae",
+        "Escherichia coli",
+        "Bacillus subtilis",
+        "Lactic acid bacteria"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 135,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes aimed at minimizing undesirable metabolites, a reduction in biogenic amines and their precursors is most directly associated with which concurrent metabolic outcome?",
+      "options": [
+        "Increased ethanol concentration and elevated pH stability",
+        "Higher levels of fusel alcohols and enhanced ester formation",
+        "Reduced acetaldehyde accumulation and increased sulfur dioxide binding",
+        "less acetic acid, less biogenic amines and precursors and less ethyl carbamate precursors"
+      ],
+      "answer": "less acetic acid, less biogenic amines and precursors and less ethyl carbamate precursors"
+    },
+    {
+      "id": 136,
+      "type": "multiple_choice",
+      "question": "In the context of traditional fermented fruit-vegetable tea preparations, which organic acid is predominantly generated through microbial metabolism, particularly by lactic acid bacteria during anaerobic fermentation?",
+      "options": [
+        "Acetic acid",
+        "Citric acid",
+        "Butyric acid",
+        "Lactic acid"
+      ],
+      "answer": "Lactic acid"
+    },
+    {
+      "id": 137,
+      "type": "true_false",
+      "question": "Lipase inhibition results in a measurable biochemical yield of 63.93 percent under standardized experimental conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 138,
+      "type": "true_false",
+      "question": "Compound enzyme treatment involving cellulase utilizes cellulose as its substrate to catalyze the hydrolysis of β-1,4-glycosidic bonds in plant cell wall polymers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 139,
+      "type": "multiple_choice",
+      "question": "Which substrate is used in the extraction process involving liquid carbon dioxide as described in the given context?",
+      "options": [
+        "apple pulp",
+        "wheat bran",
+        "soy lecithin",
+        "blackberry pomace"
+      ],
+      "answer": "blackberry pomace"
+    },
+    {
+      "id": 140,
+      "type": "multiple_choice",
+      "question": "In traditional vegetable fermentation processes conducted at ambient room temperature over a 3- to 4-day period, which substrate is essential for creating the selective environment that promotes lactic acid bacteria while inhibiting spoilage organisms?",
+      "options": [
+        "Vinegar",
+        "Sugar syrup",
+        "Salt water",
+        "Distilled water"
+      ],
+      "answer": "Salt water"
+    },
+    {
+      "id": 141,
+      "type": "true_false",
+      "question": "The production of fermented dry sausages relies on meat-derived commodities as the primary substrate for microbial fermentation and biochemical transformation during ripening.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 142,
+      "type": "true_false",
+      "question": "Lactic acid bacteria produce a mixture of daidzein and genistein (MDG).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 143,
+      "type": "true_false",
+      "question": "Purified Rep protein is produced by Lactobacillus plantarum g63.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 144,
+      "type": "multiple_choice",
+      "question": "In the context of metabolic studies examining energy balance and substrate utilization, which value represents the threshold of fermentable tetrasaccharide fraction (FTF) that correlates directly with baseline body weight regulation in controlled dietary trials?",
+      "options": [
+        "2.5% FTF",
+        "7.5% FTF",
+        "10% FTF",
+        "5% FTF"
+      ],
+      "answer": "5% FTF"
+    },
+    {
+      "id": 145,
+      "type": "multiple_response",
+      "question": "Which of the following are true regarding ethanolic extraction?",
+      "options": [
+        "Uses fresh flowering herb of Atropa belladonna var. belladonna (L.) as substrate",
+        "Yields higher atropine concentration than aqueous-fermented extracts",
+        "Shows no difference in atropine concentration compared to aqueous-fermented extracts",
+        "Requires refrigeration below 0°C for optimal yield",
+        "Primarily used for extracting water-soluble polysaccharides"
+      ],
+      "answer": [
+        "Uses fresh flowering herb of Atropa belladonna var. belladonna (L.) as substrate",
+        "Shows no difference in atropine concentration compared to aqueous-fermented extracts"
+      ]
+    },
+    {
+      "id": 146,
+      "type": "multiple_choice",
+      "question": "Which value corresponds to the yield associated with EKV-NELSKD?",
+      "options": [
+        "IC50 = 42 mu M g/L",
+        "EC50 = 98 mu M g/L",
+        "LD50 = 150 mu M g/L",
+        "IC50 = 98 mu M g/L"
+      ],
+      "answer": "IC50 = 98 mu M g/L"
+    },
+    {
+      "id": 147,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes that utilize microbial metabolism to generate bioactive compounds, amino acid fermented liquid is most directly applied in which commercial domain due to its organoleptic enhancement properties?",
+      "options": [
+        "Pharmaceutical excipients",
+        "Biofuel synthesis",
+        "Textile dye stabilization",
+        "Food flavoring"
+      ],
+      "answer": "Food flavoring"
+    },
+    {
+      "id": 148,
+      "type": "multiple_choice",
+      "question": "In the context of batch bioreactor studies aimed at optimizing microbial metabolism for organic acid production, which substrate is most directly utilized by certain bacterial strains to drive lactate biosynthesis under anaerobic conditions?",
+      "options": [
+        "Ethanol",
+        "Acetate",
+        "Succinate",
+        "Lactate"
+      ],
+      "answer": "Lactate"
+    },
+    {
+      "id": 149,
+      "type": "true_false",
+      "question": "The application of rhamnolipid fermentation treatment liquid results in a significant reduction of zinc, iron, and selenium content in wheat grains.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 150,
+      "type": "true_false",
+      "question": "Sonication-assisted fermentation is performed under conditions that occur exclusively during active inoculation rather than during storage.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 151,
+      "type": "multiple_choice",
+      "question": "Which substrate is primarily used in the generation of flavors during traditional fermentation processes?",
+      "options": [
+        "Maltose",
+        "Yeast extract",
+        "Lactose",
+        "jiuqu"
+      ],
+      "answer": "jiuqu"
+    },
+    {
+      "id": 152,
+      "type": "true_false",
+      "question": "The bacterial strain Lactiplantibacillus plantarum is capable of producing 4-methyloctanoic acid as a metabolic product during its growth under appropriate fermentation conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 153,
+      "type": "true_false",
+      "question": "The fermentation of wild blueberry juice is mediated by lactic acid bacteria, which metabolize sugars present in the juice to produce lactic acid as a primary fermentation product.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 154,
+      "type": "multiple_choice",
+      "question": "In the context of industrial biotechnology, which plant-derived substrate is most commonly utilized in genetic engineering workflows aimed at optimizing biofuel and biochemical production through microbial fermentation?",
+      "options": [
+        "Corn starch",
+        "Wheat bran",
+        "Rice husk",
+        "Sugar cane"
+      ],
+      "answer": "Sugar cane"
+    },
+    {
+      "id": 155,
+      "type": "true_false",
+      "question": "The fermentation of fruit stock solution is mediated by lactic acid bacteria, which metabolize sugars to produce lactic acid as a primary end product under suitable anaerobic or microaerophilic conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 156,
+      "type": "true_false",
+      "question": "Short chain fatty acid fermentation liquid is derived from pig farm manure through microbial anaerobic digestion processes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 157,
+      "type": "true_false",
+      "question": "The fermentation of extruded CPBP results in a significantly lower count of total enterobacteria per liter, with statistical significance at p ≤ 0.05.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 158,
+      "type": "multiple_choice",
+      "question": "What is the typical concentration range of vitamin additive used in aquaculture feed, as defined by the has_yield relation?",
+      "options": [
+        "10-20 ml vitamin additive g/L",
+        "80-100 ml vitamin additive g/L",
+        "5-15 ml vitamin additive g/L",
+        "40-70 ml vitamin additive g/L"
+      ],
+      "answer": "40-70 ml vitamin additive g/L"
+    },
+    {
+      "id": 159,
+      "type": "multiple_choice",
+      "question": "In the context of stereoselective polymer chemistry, for which specific application is chiral L-PLA most directly utilized due to its enantiomeric purity and structural compatibility?",
+      "options": [
+        "synthesis of poly(phenyllactic acid)s",
+        "degradation of polystyrene microplastics",
+        "catalysis of peptide bond formation in ribosomes",
+        "stabilization of lipid bilayers in archaeal membranes"
+      ],
+      "answer": "synthesis of poly(phenyllactic acid)s"
+    },
+    {
+      "id": 160,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation for producing hot pack cream cheese, which substrate is specifically utilized to support microbial activity and texture development during processing?",
+      "options": [
+        "Whole milk",
+        "Skim milk",
+        "Whey protein isolate",
+        "Lactose syrup"
+      ],
+      "answer": "Skim milk"
+    },
+    {
+      "id": 161,
+      "type": "multiple_choice",
+      "question": "In the context of agricultural nutrient management for cereal crops under temperate conditions, which application rate of fertilizer granules is empirically associated with optimal yield performance as established in peer-reviewed agronomic field trials?",
+      "options": [
+        "50-60 kg/hectare g/L",
+        "120-130 kg/hectare g/L",
+        "200-210 kg/hectare g/L",
+        "80-90 kg/hectare g/L"
+      ],
+      "answer": "80-90 kg/hectare g/L"
+    },
+    {
+      "id": 162,
+      "type": "true_false",
+      "question": "The fermentation of cracked green olives utilizes cracked green olives as the primary substrate for microbial metabolic activity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 163,
+      "type": "true_false",
+      "question": "The PCR-DGGE technique is employed to analyze microbial community diversity in pit mud, as it utilizes this substrate to resolve DNA fragments based on sequence differences through denaturing gradient gel electrophoresis.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 164,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes involving lactic acid bacteria, which outcome is most directly associated with their metabolic activity under anaerobic conditions?",
+      "options": [
+        "raises the production efficiency",
+        "decreases microbial diversity",
+        "increases oxygen solubility",
+        "accelerates lipid peroxidation"
+      ],
+      "answer": "raises the production efficiency"
+    },
+    {
+      "id": 165,
+      "type": "true_false",
+      "question": "Ethyl phenylacetate is produced by lactic acid bacteria.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 166,
+      "type": "multiple_response",
+      "question": "Which of the following are true regarding short chain carboxylic acids (SCCAs)?",
+      "options": [
+        "Produced by Acetobacter",
+        "Produced by Turiibacter",
+        "Synthesized exclusively in mitochondria of human cells",
+        "Derived primarily from fungal degradation of cellulose",
+        "Require UV light for biosynthesis"
+      ],
+      "answer": [
+        "Produced by Acetobacter",
+        "Produced by Turiibacter"
+      ]
+    },
+    {
+      "id": 167,
+      "type": "true_false",
+      "question": "Leukocyte differential counts yield time-independent effects rather than dose-dependent effects in response to pharmacological interventions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 168,
+      "type": "true_false",
+      "question": "The dry biomass of lactic acid bacteria is produced by Streptococcus thermophilus under standard industrial fermentation conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 169,
+      "type": "multiple_choice",
+      "question": "In the context of biomass-derived solvent systems for lignocellulosic fractionation, which agricultural residue is most appropriately utilized as the substrate in choline chloride–formic acid (ChCl:FA) deep eutectic solvent processes to enhance delignification efficiency?",
+      "options": [
+        "Wheat straw",
+        "Rice husk",
+        "Corn stover",
+        "Oil palm empty fruit bunches (EFB)"
+      ],
+      "answer": "Oil palm empty fruit bunches (EFB)"
+    },
+    {
+      "id": 170,
+      "type": "true_false",
+      "question": "Heterologous expression systems can utilize isoflavone glycosides as substrates for the production or modification of bioactive compounds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 171,
+      "type": "multiple_choice",
+      "question": "In the context of fermented dairy product development, which microbial agent is directly responsible for the biochemical transformation that yields asparagus yogurt through controlled fermentation?",
+      "options": [
+        "Lactic acid bacteria fermenting agent",
+        "Saccharomyces cerevisiae starter culture",
+        "Acetobacter aceti oxidation complex",
+        "Bacillus subtilis proteolytic consortium"
+      ],
+      "answer": "Lactic acid bacteria fermenting agent"
+    },
+    {
+      "id": 172,
+      "type": "true_false",
+      "question": "The fermentation of olive leaves utilizes an aqueous solution with reduced glucose content as its substrate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 173,
+      "type": "multiple_choice",
+      "question": "In the context of traditional dairy fermentation processes, which substrate is directly utilized by microbial cultures to initiate the biochemical transformation that yields fermented milk products such as yogurt or kefir?",
+      "options": [
+        "Raw material milk",
+        "Sodium chloride",
+        "Calcium carbonate",
+        "Distilled water"
+      ],
+      "answer": "Raw material milk"
+    },
+    {
+      "id": 174,
+      "type": "true_false",
+      "question": "The alpha-amino group content in the sample yields a concentration of 740.5 millimoles per gram per liter under standard analytical conditions.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 175,
+      "type": "true_false",
+      "question": "Fermented livestock and poultry fermentation mattress material is derived from fresh livestock manure.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 176,
+      "type": "multiple_choice",
+      "question": "In the context of bioactive peptide extraction from hemp seeds, which microbial group is primarily responsible for generating the enzymatic conditions necessary to produce hemp seed oligopeptide extracting solution through fermentation?",
+      "options": [
+        "Lactic acid bacteria",
+        "Saccharomyces cerevisiae",
+        "Bacillus subtilis",
+        "Escherichia coli"
+      ],
+      "answer": "Lactic acid bacteria"
+    },
+    {
+      "id": 177,
+      "type": "true_false",
+      "question": "Selenium nanoparticles (SeNPs) exhibit a yield associated with triangle E values less than -80 kcal/mol g/L.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 178,
+      "type": "true_false",
+      "question": "Lactic acid bacteria produce succinic acid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 179,
+      "type": "true_false",
+      "question": "Fermented and purified xylitol uses xylitol as a substrate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 180,
+      "type": "multiple_choice",
+      "question": "In experimental sourdough production, which substrate is directly utilized by microbial consortia to drive fermentation dynamics and flavor development?",
+      "options": [
+        "Yeast extract",
+        "Malted barley",
+        "Rye bran",
+        "sourdoughs"
+      ],
+      "answer": "sourdoughs"
+    },
+    {
+      "id": 181,
+      "type": "true_false",
+      "question": "Lactic acid bacteria are known to produce immunomodulatory metabolites that can influence host immune responses.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 182,
+      "type": "true_false",
+      "question": "Greater acid detergent fiber digestibility (IVADFD) is associated with increased yield potential in forage crops due to enhanced nutrient availability and improved ruminal fermentation efficiency.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 183,
+      "type": "true_false",
+      "question": "The fermentation of spicy bean paste is primarily mediated by Saccharomyces cerevisiae, which drives the biochemical transformations responsible for its characteristic flavor and texture.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 184,
+      "type": "multiple_choice",
+      "question": "In the context of membrane integrated repeated batch fermentation (MIRB), which carbon substrate is most commonly utilized to support microbial growth and sustain repeated cycles of product formation?",
+      "options": [
+        "Glucose",
+        "Ethanol",
+        "Glycerol",
+        "Acetate"
+      ],
+      "answer": "Glucose"
+    },
+    {
+      "id": 185,
+      "type": "multiple_choice",
+      "question": "In the context of microbial fermentation processes applied to post-harvest coffee processing, which substrate is specifically targeted for complete degradation by enzymatic or bacterial action to facilitate mucilage removal and improve bean quality?",
+      "options": [
+        "mucilage layers in coffee cherries",
+        "waxy cuticle of coffee leaves",
+        "cellulose-rich parchment layer",
+        "lipid bodies within coffee beans"
+      ],
+      "answer": "mucilage layers in coffee cherries"
+    },
+    {
+      "id": 186,
+      "type": "multiple_choice",
+      "question": "In the context of hydrogen-assisted biological biogas upgrading, which value represents the experimentally determined energy yield per unit mass and concentration of biopulp under optimized process conditions?",
+      "options": [
+        "9724 MJ/t biopulp g/L",
+        "8530 MJ/t biopulp g/L",
+        "10240 MJ/t biopulp g/L",
+        "7600 MJ/t biopulp g/L"
+      ],
+      "answer": "9724 MJ/t biopulp g/L"
+    },
+    {
+      "id": 187,
+      "type": "multiple_choice",
+      "question": "Which substrate is used in the fermentation process involving charcoal at low temperature?",
+      "options": [
+        "Charcoal",
+        "Yeast",
+        "Limestone",
+        "dropwort"
+      ],
+      "answer": "dropwort"
+    },
+    {
+      "id": 188,
+      "type": "true_false",
+      "question": "The addition of enzymatic hydrolysate into a flash extractor facilitates the production of ultrafine powder by acting upon its substrate during the extraction process.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 189,
+      "type": "multiple_choice",
+      "question": "In the context of industrial fermentation processes involving microbial conversion of carbohydrates into ethanol or other metabolites, which substrate is directly utilized by fermentative microorganisms following enzymatic hydrolysis of complex polysaccharides?",
+      "options": [
+        "Unprocessed starch granules",
+        "Cellulolytic enzyme complexes",
+        "Thermally denatured proteins",
+        "Saccharified raw material"
+      ],
+      "answer": "Saccharified raw material"
+    },
+    {
+      "id": 190,
+      "type": "true_false",
+      "question": "Hydrolysis pretreatment uses agricultural straw as its primary substrate in industrial bioconversion processes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 191,
+      "type": "multiple_choice",
+      "question": "In the context of recombinant protein expression systems, pRAF800 is known to confer a distinct advantage in bioprocessing due to its association with which characteristic that enhances long-term productivity?",
+      "options": [
+        "highly stable",
+        "thermally sensitive",
+        "rapidly degradable",
+        "metabolically inert"
+      ],
+      "answer": "highly stable"
+    },
+    {
+      "id": 192,
+      "type": "true_false",
+      "question": "The fermentation of wheat flour tortillas is primarily carried out by the bacterial strain Lactobacillus acidophilus, which dominates the sourdough microbiota responsible for dough acidification and texture development.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    },
+    {
+      "id": 193,
+      "type": "true_false",
+      "question": "Incorporating 15% silkworm feed into the plant protein diet of carp has been shown to result in measurable yield improvements.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 194,
+      "type": "true_false",
+      "question": "Pullulanase is applied in the production or processing of amino acids.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 195,
+      "type": "true_false",
+      "question": "The process of quick-fermentation utilizes green onions as a substrate to facilitate microbial metabolic activity and flavor development.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 196,
+      "type": "multiple_choice",
+      "question": "In the context of microbial fermentation processes involving starter culture inoculums traditionally applied in meat science, which substrate is specifically utilized to support the growth and metabolic activity of lactic acid bacteria for product development?",
+      "options": [
+        "Soy protein isolate",
+        "Whey permeate",
+        "Beef",
+        "Corn starch"
+      ],
+      "answer": "Beef"
+    },
+    {
+      "id": 197,
+      "type": "true_false",
+      "question": "The fermentation of soybean meal for a duration of 15 to 20 days results in its utilization as a substrate for microbial metabolic activity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 198,
+      "type": "true_false",
+      "question": "Drying in a microwave until residual humidity reaches 20% is performed under conditions of 80–90 degrees Celsius for a duration of one hour.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
+    },
+    {
+      "id": 199,
+      "type": "multiple_choice",
+      "question": "In the context of industrial bioprocessing, which substrate is directly utilized in an integrated separation and extraction protocol specifically designed for recovering nylon 54 salts from microbial co-fermentation systems?",
+      "options": [
+        "Cell lysate",
+        "Aqueous ethanol solution",
+        "Synthetic polymer matrix",
+        "Fermentation broth"
+      ],
+      "answer": "Fermentation broth"
+    },
+    {
+      "id": 200,
+      "type": "true_false",
+      "question": "The use of mushroom culture medium results in a decrease in yield due to inhibitory metabolic byproducts accumulating during mycelial growth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
+    }
+  ]
+}
